@@ -1,0 +1,97 @@
+/* ================= TOPBAR ================= */
+
+.admin-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 16px 22px;
+  margin-bottom: 24px;
+
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* TITLE */
+.topbar-title {
+  font-size: 22px;
+  font-weight: 800;
+  color: #1f3d2b;
+}
+
+/* RIGHT SECTION */
+.admin-top-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* NOTIFICATION ICON */
+.topbar-icon {
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.topbar-icon:hover {
+  transform: scale(1.2);
+}
+
+/* PROFILE */
+.admin-profile {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* AVATAR */
+.admin-avatar {
+  width: 36px;
+  height: 36px;
+  background: linear-gradient(135deg, #0c831f, #16a34a);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-weight: bold;
+}
+
+/* USER NAME */
+.admin-user {
+  font-weight: 600;
+  color: #333;
+}
+
+/* LOGOUT BUTTON */
+.logout-btn {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(239, 68, 68, 0.3);
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+  .topbar-title {
+    font-size: 18px;
+  }
+
+  .admin-user {
+    display: none;
+  }
+}

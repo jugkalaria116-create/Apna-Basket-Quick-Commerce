@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BasketAI</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+<style>
+
+:root{
+--primary:#6366f1;
+--secondary:#4f46e5;
+--bg:#eef2ff;
+--chat:rgba(255,255,255,0.7);
+}
+
+body{
+margin:0;
+font-family:'Inter',sans-serif;
+background:var(--bg);
+}
+
+/* ================= TOGGLE BUTTON ================= */
+
+#chatToggle{
+position:fixed;
+bottom:25px;
+right:25px;
+width:65px;
+height:65px;
+border-radius:50%;
+border:none;
+font-size:28px;
+color:white;
+cursor:pointer;
+background:linear-gradient(135deg,var(--primary),var(--secondary));
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+
+animation:pulse 2s infinite;
+transition:0.3s;
+}
+
+#chatToggle:hover{
+transform:scale(1.1);
+}
+
+@keyframes pulse{
+0%{box-shadow:0 0 0 0 rgba(99,102,241,0.5)}
+70%{box-shadow:0 0 0 20px rgba(99,102,241,0)}
+100%{box-shadow:0 0 0 0 rgba(99,102,241,0)}
+}
+
+/* ================= CHAT BOX ================= */
+
+#chatBox{
+position:fixed;
+bottom:100px;
+right:25px;
+width:380px;
+height:550px;
+
+background:var(--chat);
+backdrop-filter:blur(20px);
+
+border-radius:20px;
+box-shadow:0 25px 60px rgba(0,0,0,0.25);
+
+display:none;
+flex-direction:column;
+overflow:hidden;
+
+animation:slideUp 0.4s ease;
+}
+
+@keyframes slideUp{
+from{
+opacity:0;
+transform:translateY(50px) scale(0.95);
+}
+to{
+opacity:1;
+transform:translateY(0) scale(1);
+}
+}
+
+/* ================= HEADER ================= */
+
+#header{
+background:linear-gradient(135deg,var(--primary),var(--secondary));
+color:white;
+padding:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+font-weight:600;
+}
+
+/* ================= MESSAGES ================= */
+
+#messages{
+flex:1;
+padding:15px;
+overflow:auto;
+scroll-behavior:smooth;
+}
+
+/* SCROLLBAR */
+#messages::-webkit-scrollbar{
+width:6px;
+}
+#messages::-webkit-scrollbar-thumb{
+background:#c7d2fe;
+border-radius:10px;
+}
+
+/* ================= MESSAGE ================= */
+
+.msg{
+display:flex;
+margin:12px 0;
+gap:8px;
+animation:fadeUp 0.3s ease;
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(10px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.user{
+justify-content:flex-end;
+}
+
+.bubble{
+padding:12px 14px;
+border-radius:16px;
+max-width:70%;
+font-size:14px;
+position:relative;
+}
+
+/* USER BUBBLE */
+.user .bubble{
+background:linear-gradient(135deg,var(--primary),var(--secondary));
+color:white;
+border-bottom-right-radius:4px;
+}
+
+/* BOT BUBBLE */
+.bot .bubble{
+background:#f1f5ff;
+border-bottom-left-radius:4px;
+}
+
+/* AVATAR */
+.avatar{
+width:30px;
+height:30px;
+background:var(--primary);
+color:white;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+/* ================= PRODUCT CARD ================= */
+
+.product{
+border:1px solid #eee;
+border-radius:14px;
+padding:10px;
+margin-top:8px;
+background:white;
+transition:0.3s;
+}
+
+.product:hover{
+transform:translateY(-5px) scale(1.02);
+box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+.product img{
+width:100%;
+border-radius:10px;
+}
+
+.product-name{
+font-weight:600;
+margin-top:6px;
+}
+
+.product-price{
+color:#10b981;
+font-weight:600;
+}
+
+/* ================= TYPING ================= */
+
+.typing span{
+width:6px;
+height:6px;
+background:#666;
+border-radius:50%;
+display:inline-block;
+margin-right:3px;
+animation:bounce 1s infinite;
+}
+
+.typing span:nth-child(2){animation-delay:.2s}
+.typing span:nth-child(3){animation-delay:.4s}
+
+/* ================= SUGGESTIONS ================= */
+
+.suggestions{
+border-top:1px solid #ddd;
+padding:10px;
+}
+
+.suggestions span{
+background:#eef2ff;
+padding:6px 12px;
+margin:4px;
+border-radius:20px;
+cursor:pointer;
+display:inline-block;
+transition:0.3s;
+}
+
+.suggestions span:hover{
+background:var(--primary);
+color:white;
+transform:scale(1.05);
+}
+
+/* ================= INPUT ================= */
+
+#inputArea{
+display:flex;
+border-top:1px solid #ddd;
+}
+
+#inputArea input{
+flex:1;
+padding:14px;
+border:none;
+outline:none;
+font-size:14px;
+}
+
+#inputArea input:focus{
+background:#f9fafb;
+}
+
+/* BUTTONS */
+
+#send, #mic{
+border:none;
+padding:14px;
+cursor:pointer;
+transition:0.2s;
+}
+
+#send{
+background:var(--primary);
+color:white;
+}
+
+#mic{
+background:#10b981;
+color:white;
+}
+
+#send:hover, #mic:hover{
+transform:scale(1.1);
+}
+
+#send:active, #mic:active{
+transform:scale(0.95);
+}
+
+</style>
+</head>
+
+<body>
+
+<button id="chatToggle">💬</button>
+
+<div id="chatBox">
+
+<div id="header">
+BasketAI 🛒
+<span onclick="toggleChat()" style="cursor:pointer">✕</span>
+</div>
+
+<div id="messages"></div>
+
+<div class="suggestions">
+<span onclick="quick('show milk')">Milk</span>
+<span onclick="quick('bread under 50')">Bread</span>
+<span onclick="quick('track order 123')">Track Order</span>
+</div>
+
+<div id="inputArea">
+<input id="text" placeholder="Ask about products..." autocomplete="off">
+<button id="mic" onclick="voice()">🎤</button>
+<button id="send" onclick="send()">➤</button>
+</div>
+
+</div>
+
+<script>
+
+const box=document.getElementById("chatBox");
+const btn=document.getElementById("chatToggle");
+const messages=document.getElementById("messages");
+const input=document.getElementById("text");
+
+btn.onclick=()=>toggleChat();
+
+/* ENTER KEY */
+
+input.addEventListener("keydown",function(e){
+if(e.key==="Enter"){
+e.preventDefault();
+send();
+}
+});
+
+function toggleChat(){
+box.style.display = box.style.display==="flex" ? "none" : "flex";
+}
+
+/* TIME */
+
+function time(){
+return new Date().toLocaleTimeString([],{
+hour:'2-digit',
+minute:'2-digit'
+});
+}
+
+/* USER MESSAGE */
+
+function addUser(msg){
+
+messages.innerHTML+=`
+<div class="msg user">
+<div class="bubble">${msg}
+<div style="font-size:10px">${time()}</div>
+</div>
+</div>
+`;
+
+messages.scrollTop=messages.scrollHeight;
+
+}
+
+/* BOT MESSAGE */
+
+function addBot(msg){
+
+messages.innerHTML+=`
+<div class="msg bot">
+<div class="avatar">🤖</div>
+<div class="bubble">
+${msg}
+<div style="font-size:10px">${time()}</div>
+</div>
+</div>
+`;
+
+messages.scrollTop=messages.scrollHeight;
+
+}
+
+/* PRODUCT CARD */
+
+function addProduct(p){
+
+messages.innerHTML+=`
+<div class="msg bot">
+<div class="avatar">🛒</div>
+<div class="bubble">
+
+<div class="product">
+<img src="${p.image}">
+<div class="product-name">${p.name}</div>
+<div class="product-price">₹${p.price}</div>
+</div>
+
+</div>
+</div>
+`;
+
+messages.scrollTop=messages.scrollHeight;
+
+}
+
+/* TYPING */
+
+function typing(){
+
+const id="typing";
+
+messages.innerHTML+=`
+<div id="${id}" class="msg bot">
+<div class="avatar">🤖</div>
+<div class="bubble">
+<div class="typing">
+<span></span><span></span><span></span>
+</div>
+</div>
+</div>
+`;
+
+messages.scrollTop=messages.scrollHeight;
+
+return id;
+
+}
+
+/* SEND MESSAGE */
+
+async function send(){
+
+const msg=input.value.trim();
+
+if(!msg) return;
+
+addUser(msg);
+
+input.value="";
+
+const t=typing();
+
+try{
+
+const res=await fetch("http://localhost:5000/chat",{
+
+method:"POST",
+
+headers:{
+"Content-Type":"application/json"
+},
+
+body:JSON.stringify({
+message:msg
+})
+
+});
+
+const data=await res.json();
+console.log("FULL DATA:", data); 
+
+document.getElementById(t).remove();
+
+if(data.type === "add_to_cart"){
+
+  console.log("ADD TO CART TRIGGERED"); // 👈 DEBUG
+
+  addBot(data.reply);
+
+  Swal.fire({
+    icon: "success",
+    title: "Added to Cart 🛒",
+    text: data.product?.name || "Product added",
+    timer: 1500,
+    showConfirmButton: false
+  });
+
+}
+else if(data.products){
+
+  data.products.forEach(p=>{
+    addProduct(p);
+  });
+
+}
+else{
+
+  addBot(data.reply);
+
+}
+
+}catch(err){
+
+document.getElementById(t).remove();
+addBot("⚠ Server error");
+
+}
+
+}
+
+/* QUICK BUTTON */
+
+function quick(text){
+
+input.value=text;
+send();
+
+}
+
+/* VOICE */
+
+function voice(){
+
+const SpeechRecognition =
+window.SpeechRecognition ||
+window.webkitSpeechRecognition;
+
+if(!SpeechRecognition){
+
+alert("Voice not supported");
+
+return;
+
+}
+
+const rec=new SpeechRecognition();
+
+rec.start();
+
+rec.onresult=e=>{
+
+input.value=e.results[0][0].transcript;
+send();
+
+};
+
+}
+
+</script>
+
+</body>
+</html>

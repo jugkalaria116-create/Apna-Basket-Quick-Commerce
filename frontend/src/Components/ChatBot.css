@@ -1,0 +1,278 @@
+/* ================= GLOBAL ================= */
+
+:root{
+--primary:#00b761;
+--secondary:#00d47a;
+--bg:#f8fafc;
+--card:#ffffff;
+--shadow:0 15px 40px rgba(0,0,0,0.15);
+}
+
+body{
+background:var(--bg);
+font-family:system-ui;
+}
+
+/* ================= FLOAT BUTTON ================= */
+
+.chat-toggle{
+position:fixed;
+bottom:24px;
+right:24px;
+width:65px;
+height:65px;
+border-radius:50%;
+border:none;
+background:linear-gradient(135deg,var(--primary),var(--secondary));
+color:white;
+font-size:26px;
+cursor:pointer;
+z-index:999;
+
+box-shadow:0 12px 30px rgba(0,0,0,0.25);
+transition:0.3s;
+}
+
+.chat-toggle:hover{
+transform:scale(1.1);
+}
+
+/* ================= CHAT BOX ================= */
+
+.chat-box{
+position:fixed;
+bottom:100px;
+right:24px;
+width:370px;
+height:540px;
+
+background:var(--card);
+border-radius:24px;
+
+display:flex;
+flex-direction:column;
+overflow:hidden;
+
+box-shadow:var(--shadow);
+
+animation:enter 0.35s ease;
+}
+
+@keyframes enter{
+from{
+opacity:0;
+transform:translateY(30px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* ================= HEADER ================= */
+
+.chat-header{
+background:linear-gradient(135deg,var(--primary),var(--secondary));
+color:white;
+padding:18px 22px;
+font-size:18px;
+font-weight:600;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.close-btn{
+cursor:pointer;
+transition:0.3s;
+}
+
+.close-btn:hover{
+transform:rotate(90deg);
+}
+
+/* ================= CHAT BODY ================= */
+
+.chat-body{
+flex:1;
+padding:16px;
+overflow-y:auto;
+display:flex;
+flex-direction:column;
+gap:12px;
+}
+
+/* ================= USER MESSAGE ================= */
+
+.user-msg{
+align-self:flex-end;
+background:linear-gradient(135deg,var(--primary),var(--secondary));
+color:white;
+padding:12px 16px;
+border-radius:18px 18px 6px 18px;
+max-width:70%;
+font-size:14px;
+box-shadow:0 4px 10px rgba(0,183,97,0.3);
+}
+
+/* ================= BOT MESSAGE ================= */
+
+.bot-msg{
+align-self:flex-start;
+background:#ffffff;
+padding:12px 16px;
+border-radius:18px 18px 18px 6px;
+max-width:75%;
+font-size:14px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* ================= QUICK BUTTONS ================= */
+
+.quick-buttons{
+display:flex;
+gap:10px;
+padding:12px 16px;
+border-top:1px solid #eee;
+}
+
+.quick-buttons button{
+background:#f1f5f9;
+border:none;
+padding:8px 14px;
+border-radius:20px;
+font-size:13px;
+cursor:pointer;
+transition:0.25s;
+}
+
+.quick-buttons button:hover{
+background:var(--primary);
+color:white;
+transform:scale(1.05);
+}
+
+/* ================= INPUT ================= */
+
+.chat-input{
+display:flex;
+align-items:center;
+background:#ffffff;
+border-top:1px solid #eee;
+}
+
+/* INPUT FIELD */
+
+.chat-input input{
+flex:1;
+padding:14px;
+border:none;
+outline:none;
+font-size:14px;
+}
+
+/* MIC BUTTON */
+
+.mic-btn{
+width:55px;
+height:55px;
+background:#f1f1f1;
+border:none;
+cursor:pointer;
+display:flex;
+align-items:center;
+justify-content:center;
+transition:0.3s;
+}
+
+.mic-btn.listening{
+background:#ff3b3b;
+color:white;
+animation:micPulse 1s infinite;
+}
+
+@keyframes micPulse{
+0%{transform:scale(1)}
+50%{transform:scale(1.1)}
+100%{transform:scale(1)}
+}
+
+/* SEND BUTTON */
+
+.send-btn{
+width:65px;
+height:55px;
+background:linear-gradient(135deg,var(--primary),var(--secondary));
+color:white;
+border:none;
+cursor:pointer;
+display:flex;
+align-items:center;
+justify-content:center;
+transition:0.3s;
+}
+
+.send-btn:hover{
+transform:scale(1.1);
+}
+
+/* ================= PRODUCT ================= */
+
+.chat-product{
+background:white;
+padding:12px;
+border-radius:14px;
+box-shadow:0 6px 18px rgba(0,0,0,0.1);
+display:flex;
+flex-direction:column;
+align-items:center;
+transition:0.3s;
+}
+
+.chat-product:hover{
+transform:translateY(-5px) scale(1.02);
+box-shadow:0 12px 25px rgba(0,0,0,0.15);
+}
+
+.chat-product img{
+width:80px;
+height:80px;
+border-radius:10px;
+object-fit:cover;
+margin-bottom:6px;
+}
+
+.product-name{
+font-weight:600;
+}
+
+.product-price{
+color:var(--primary);
+font-weight:600;
+margin:5px 0;
+}
+
+.chat-product button{
+background:linear-gradient(135deg,var(--primary),var(--secondary));
+color:white;
+border:none;
+padding:6px 12px;
+border-radius:8px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.chat-product button:hover{
+transform:scale(1.05);
+}
+
+/* ================= SCROLLBAR ================= */
+
+.chat-body::-webkit-scrollbar{
+width:6px;
+}
+
+.chat-body::-webkit-scrollbar-thumb{
+background:#d1d5db;
+border-radius:10px;
+}

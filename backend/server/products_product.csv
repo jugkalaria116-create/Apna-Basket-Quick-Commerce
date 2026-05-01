@@ -1,0 +1,111 @@
+﻿id,name,price,stock,image,created_at,category_id
+1,Tomato,30,120,products/cherry-tomato-4330441_640.jpg,2026-01-25 09:46:07.460774,2
+2,Potato,25,100,products/potato-3440360_640.jpg,2026-01-25 09:47:02.452617,2
+3,Onion,35,200,products/onion-1430062_640.jpg,2026-01-25 09:47:53.345791,2
+4,Carrot,40,60,products/carrots-673184_640.jpg,2026-01-25 09:48:12.187036,2
+5,Cabbage,30,40,products/cabbage-3722498_640.jpg,2026-01-25 09:48:46.678936,2
+6,Cauliflower,45,20,products/cauliflower-1465732_640.jpg,2026-01-25 09:49:07.336005,2
+7,Spinach,20,30,products/spinach-3463248_640.jpg,2026-01-25 09:49:35.568499,2
+8,Ladyfinger,50,20,products/okra-5561569_640.jpg,2026-01-25 09:49:54.673790,2
+9,Capsicum,55,30,products/capsicum-8879944_640.jpg,2026-01-25 09:50:14.266447,2
+10,Apple,120,50,products/apple-256268_640.jpg,2026-01-25 09:54:11.682872,2
+11,Banana,40,150,products/banana-5734_640.jpg,2026-01-25 09:54:31.763637,2
+12,Mango,150,60,products/mango-51995_640.jpg,2026-01-25 09:54:51.746307,2
+13,Orange,90,70,products/oranges-1995056_640.jpg,2026-01-25 09:55:10.321899,2
+14,Grapes,180,40,products/grape-3716718_640.jpg,2026-01-25 09:56:02.944738,2
+15,Papaya,60,30,products/papaya-7748668_640.jpg,2026-01-25 09:56:19.342409,2
+16,Pineapple,110,20,products/pineapple-3413953_640.jpg,2026-01-25 09:56:39.528591,2
+17,Watermelon,80,20,products/watermelon-1077677_640.jpg,2026-01-25 09:56:56.711829,2
+18,Strawberry,220,15,products/strawberry-7224875_640.jpg,2026-01-25 09:57:13.454232,2
+19,Full Cream Milk,60,40,products/pink-plate-healthy-oatmeal-porridge-with-glass-jug-milk-cinnamon-sticks-wooden-board.jpg,2026-01-25 10:08:29.850057,1
+20,Toned Milk,55,50,products/glass-milk-bottle-fresh-milk.jpg,2026-01-25 10:08:48.302531,1
+21,Paneer,220,20,products/tasty-paneer-cheese-composition.jpg,2026-01-25 10:10:25.752725,1
+22,Cheese Slice,150,35,products/cheddar-cheese-wooden-surface.jpg,2026-01-25 10:12:00.866100,1
+23,White Bread,35,50,products/slices-fresh-white-bread-marble-background.jpg,2026-01-25 10:13:03.274507,1
+24,Brown Bread,45,40,products/wooden-cutting-board-with-slices-brown-bread.jpg,2026-01-25 10:13:25.671239,1
+25,Chocolate Cake,350,10,products/front-view-sweet-chocolate-cake.jpg,2026-01-25 10:13:54.241338,1
+26,Ghee,540,20,products/ghee-clarified-butter-jar-wooden-table-ai-generative.jpg,2026-01-25 10:14:28.181634,1
+27,Eggs,20,120,products/eggs-2189986_640.jpg,2026-01-25 10:16:12.731074,1
+28,Coca Cola,45,2,products/drink-462776_640.jpg,2026-01-25 10:51:14.433138,3
+29,Fanta Orange,100,2,products/brett-jordan-aKYu-H5pHJY-unsplash.jpg,2026-01-25 10:51:38.652700,3
+30,Pepsi,45,20,products/pepsi-5152332_640.jpg,2026-01-25 10:51:57.863819,3
+31,Red Bull,150,20,products/jesper-brouwers-B2Cs6kw5VNM-unsplash.jpg,2026-01-25 10:52:14.976243,3
+32,Fruits Beer,300,50,products/atoq-1ufBhJcQc-U-unsplash.jpg,2026-01-25 10:52:41.173412,3
+33,Lays Classic Salted,20,5,products/Screenshot_2026-01-25_162840.png,2026-01-25 11:07:39.729960,4
+34,lays Magic Masala,20,3,products/Screenshot_2026-01-25_162922.png,2026-01-25 11:08:02.727278,4
+35,Kurkure Masala Munch,20,10,products/Screenshot_2026-01-25_163012.png,2026-01-25 11:08:23.813931,4
+36,Kurkure Green Chutney,20,1,products/Screenshot_2026-01-25_163037.png,2026-01-25 11:08:37.571265,4
+37,Makhana Roasted,100,2,products/Screenshot_2026-01-25_163215.png,2026-01-25 11:09:02.860648,4
+38,Nachos Cheese,50,20,products/Screenshot_2026-01-25_163259.png,2026-01-25 11:09:39.201312,4
+39,Bhujiya Sev,30,20,products/Screenshot_2026-01-25_163234.png,2026-01-25 11:10:23.413818,4
+40,Popcorn Cheese,30,2,products/Screenshot_2026-01-25_163139.png,2026-01-25 11:10:54.743728,4
+41,Breakfast Bars,350,2,products/Screenshot_2026-01-25_164512.png,2026-01-25 11:20:14.380812,5
+42,Pancake Mix,300,6,products/Screenshot_2026-01-25_164622.png,2026-01-25 11:20:44.290344,5
+43,Frozen Dosa,150,8,products/Screenshot_2026-01-25_164754.png,2026-01-25 11:21:13.112064,5
+44,Frozen Idli,200,6,products/Screenshot_2026-01-25_164820.png,2026-01-25 11:21:45.405726,5
+45,Ready Paratha,150,6,products/Screenshot_2026-01-25_164735.png,2026-01-25 11:22:05.914015,5
+46,Maggi 2 Minute Noodles,20,5,products/Screenshot_2026-01-25_164313.png,2026-01-25 11:22:32.903934,5
+47,Yippee Noodles,30,5,products/Screenshot_2026-01-25_164334.png,2026-01-25 11:22:48.314453,5
+48,Top Ramen Curry,100,5,products/Screenshot_2026-01-25_164356.png,2026-01-25 11:23:04.138583,5
+49,Oats Classic,200,10,products/Screenshot_2026-01-25_164418.png,2026-01-25 11:23:47.115683,5
+50,Oats Chesses,300,50,products/Screenshot_2026-01-25_164441.png,2026-01-25 11:24:48.308690,5
+51,Good Day Biscuits,20,5,products/Screenshot_2026-01-25_171155.png,2026-01-25 11:46:57.430548,6
+52,Bourbon,20,2,products/Screenshot_2026-01-25_171245.png,2026-01-25 11:47:35.984738,6
+53,Hide & Seek,30,5,products/Screenshot_2026-01-25_171302.png,2026-01-25 11:47:55.666246,6
+54,Garlic Bread,100,6,products/Screenshot_2026-01-25_171322.png,2026-01-25 11:48:14.544902,6
+55,Tata Tea Gold,200,5,products/Screenshot_2026-01-25_172219.png,2026-01-25 11:55:19.232995,7
+56,Brooke Bond Taj Mahal,300,5,products/Screenshot_2026-01-25_172558.png,2026-01-25 11:56:07.686778,7
+57,Nescafe Classic,100,5,products/Screenshot_2026-01-25_172111.png,2026-01-25 11:56:38.901761,7
+58,Masala Tea,150,5,products/Screenshot_2026-01-25_172238.png,2026-01-25 11:56:55.614185,7
+59,Green Tea,30,5,products/Screenshot_2026-01-25_172219_v4Okfmy.png,2026-01-25 11:57:37.667929,7
+60,Cold Coffee Bottle,500,6,products/Screenshot_2026-01-25_172300.png,2026-01-25 11:58:11.564704,7
+61,Protein Milk,200,9,products/Screenshot_2026-01-25_172322.png,2026-01-25 11:58:27.157808,7
+62,Aashirvaad Atta,300,6,products/Screenshot_2026-01-25_172937.png,2026-01-25 12:05:54.370117,8
+63,Fortune Chakki Atta,150,6,products/Screenshot_2026-01-25_172954.png,2026-01-25 12:06:21.227806,8
+64,Basmati Rice,299,20,products/Screenshot_2026-01-25_173023.png,2026-01-25 12:06:51.408543,8
+65,Moong Dal,250,6,products/Screenshot_2026-01-25_173351.png,2026-01-25 12:07:13.555038,8
+66,Chana Dal,150,6,products/Screenshot_2026-01-25_173408.png,2026-01-25 12:07:26.546438,8
+67,Kabuli Chana,600,54,products/Screenshot_2026-01-25_173425.png,2026-01-25 12:07:50.290427,8
+68,Organic Rice,350,5,products/Screenshot_2026-01-25_173106.png,2026-01-25 12:08:16.587737,8
+69,Toor Dal,250,5,products/Screenshot_2026-01-25_173337.png,2026-01-25 12:08:39.000784,8
+70,Sona Masoori Rice,50,5,products/Screenshot_2026-01-25_173042.png,2026-01-25 12:09:11.385606,8
+71,Turmeric Powder,30,8,products/Screenshot_2026-01-25_174124.png,2026-01-25 12:15:20.850558,9
+72,Red Chilli Powder,30,6,products/Screenshot_2026-01-25_174152.png,2026-01-25 12:15:35.813297,9
+73,Coriander Powder,40,5,products/Screenshot_2026-01-25_174214.png,2026-01-25 12:15:53.615347,9
+74,Garam Masala,30,6,products/Screenshot_2026-01-25_174233.png,2026-01-25 12:16:14.366020,9
+75,Mustard Oil,300,6,products/Screenshot_2026-01-25_174253.png,2026-01-25 12:16:56.425043,9
+76,Sunflower Oil,600,5,products/Screenshot_2026-01-25_174320.png,2026-01-25 12:17:15.140449,9
+77,Olive Oil,400,5,products/Screenshot_2026-01-25_174345.png,2026-01-25 12:17:31.557844,9
+78,Ghee,1200,5,products/Screenshot_2026-01-25_174404.png,2026-01-25 12:18:01.295808,9
+79,Cumin Seeds,450,5,products/Screenshot_2026-01-25_174424.png,2026-01-25 12:18:15.015991,9
+80,Hing (Asafoetida),600,8,products/Screenshot_2026-01-25_174442.png,2026-01-25 12:18:36.246398,9
+81,Tomato Ketchup,50,8,products/Screenshot_2026-01-25_175001.png,2026-01-25 12:24:09.386401,10
+82,Chilli Sauce,60,8,products/Screenshot_2026-01-25_175024.png,2026-01-25 12:24:30.795070,10
+83,Soya Sauce,80,5,products/Screenshot_2026-01-25_175058.png,2026-01-25 12:24:43.947247,10
+84,Peanut Butter Smooth,800,5,products/Screenshot_2026-01-25_175127.png,2026-01-25 12:25:01.172696,10
+85,Peanut Butter Crunchy,400,5,products/Screenshot_2026-01-25_175143.png,2026-01-25 12:25:25.690336,10
+86,Honey,200,5,products/Screenshot_2026-01-25_175218.png,2026-01-25 12:25:41.351966,10
+87,Mayonnaise,600,4,products/Screenshot_2026-01-25_175239.png,2026-01-25 12:25:59.282683,10
+88,Pizza Sauce,650,5,products/Screenshot_2026-01-25_175320.png,2026-01-25 12:26:32.741594,10
+89,Pasta Sauce,405,5,products/Screenshot_2026-01-25_175302.png,2026-01-25 12:26:51.913066,10
+90,Garlic Spread,199,5,products/Screenshot_2026-01-25_175336.png,2026-01-25 12:27:10.344124,10
+91,Baby Diapers,200,6,products/Screenshot_2026-01-25_180655.png,2026-01-25 12:37:03.436164,11
+92,Baby Wipes,70,8,products/Screenshot_2026-01-25_180241.png,2026-01-25 12:37:26.812901,11
+93,Baby Shampoo,387,6,products/Screenshot_2026-01-25_180258.png,2026-01-25 12:37:49.326399,11
+94,Baby Lotion,600,6,products/Screenshot_2026-01-25_180312.png,2026-01-25 12:38:25.448700,11
+95,Baby Soap,100,5,products/Screenshot_2026-01-25_180332.png,2026-01-25 12:38:51.730867,11
+96,Baby Rash Cream,600,8,products/Screenshot_2026-01-25_180346.png,2026-01-25 12:39:14.665631,11
+97,Baby Feeding Bottle,150,8,products/Screenshot_2026-01-25_180406.png,2026-01-25 12:39:32.653946,11
+98,Baby Food Cereal,600,9,products/Screenshot_2026-01-25_180421.png,2026-01-25 12:39:49.663864,11
+99,Baby Toothbrush,100,6,products/Screenshot_2026-01-25_180439.png,2026-01-25 12:40:07.424428,11
+100,Baby Wet Tissues,160,8,products/Screenshot_2026-01-25_180456.png,2026-01-25 12:40:29.893173,11
+101,Dog Food Dry,1500,9,products/Screenshot_2026-01-25_181204.png,2026-01-25 12:45:37.846786,12
+102,Cat Food Dry,1200,9,products/Screenshot_2026-01-25_181218.png,2026-01-25 12:45:56.405856,12
+103,Puppy Food,100,9,products/Screenshot_2026-01-25_181231.png,2026-01-25 12:46:15.496821,12
+104,Dog Food Wet,120,6,products/Screenshot_2026-01-25_181247.png,2026-01-25 12:46:30.449706,12
+105,Cat Food Wet,1500,9,products/Screenshot_2026-01-25_181308.png,2026-01-25 12:46:50.946757,12
+106,Pet Treats,225,8,products/Screenshot_2026-01-25_181324.png,2026-01-25 12:47:17.646042,12
+107,Dog Biscuits,350,9,products/Screenshot_2026-01-25_181339.png,2026-01-25 12:47:37.904421,12
+108,Pet Shampoo,2065,8,products/Screenshot_2026-01-25_181356.png,2026-01-25 12:47:59.047354,12
+109,Pet Feeding Bowl,500,6,products/Screenshot_2026-01-25_181414.png,2026-01-25 12:48:45.422639,12
+110,Pet Toy Ball,150,9,products/Screenshot_2026-01-25_181433.png,2026-01-25 12:49:01.868481,12

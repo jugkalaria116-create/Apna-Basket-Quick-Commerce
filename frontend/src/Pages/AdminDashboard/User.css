@@ -1,0 +1,272 @@
+/* ================= USER PAGE ================= */
+.user-container {
+  padding: 24px;
+  background: linear-gradient(135deg, #f0fdf4, #ecfdf5);
+  min-height: 100vh;
+  font-family: "Nunito", sans-serif;
+}
+
+/* TITLE */
+.user-container h1 {
+  font-size: 26px;
+  font-weight: 800;
+  color: #0c831f;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+/* ================= TOOLBAR ================= */
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.toolbar input {
+  padding: 10px 14px;
+  width: 260px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+  transition: 0.2s;
+}
+
+.toolbar input:focus {
+  border-color: #0c831f;
+  box-shadow: 0 0 0 2px rgba(12,131,31,0.15);
+}
+
+.toolbar-actions button {
+  margin-left: 10px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  border: none;
+  transition: 0.3s;
+}
+
+/* BUTTONS */
+.btn-primary {
+  background: linear-gradient(135deg, #0c831f, #16a34a);
+  color: white;
+}
+
+.btn-outline {
+  border: 1px solid #cbd5e1;
+  background: white;
+}
+
+.btn-primary:hover,
+.btn-outline:hover {
+  transform: scale(1.05);
+}
+
+/* ================= TABLE WRAPPER ================= */
+.user-table-wrapper {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  overflow-x: auto;
+}
+
+/* ================= TABLE ================= */
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+/* HEADER */
+.user-table th {
+  padding: 14px;
+  text-align: left;
+  font-weight: 700;
+  color: #ffffff;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+/* BODY */
+.user-table td {
+  padding: 14px;
+  border-bottom: 1px solid #eee;
+  color: #444;
+}
+
+/* HOVER */
+.user-table tbody tr {
+  transition: 0.2s;
+}
+
+.user-table tbody tr:hover {
+  background: rgba(12, 131, 31, 0.05);
+  transform: scale(1.01);
+}
+
+/* ================= STATUS ================= */
+.status {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  color: white;
+}
+
+.status.active {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+}
+
+.status.inactive {
+  background: #9ca3af;
+}
+
+.status.banned {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+}
+
+.status.pending {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+}
+
+.status.suspended {
+  background: linear-gradient(135deg, #f97316, #ea580c);
+}
+
+/* ================= ACTIONS ================= */
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.actions button {
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.actions .edit {
+  background: #3b82f6;
+  color: white;
+}
+
+.actions .delete {
+  background: #ef4444;
+  color: white;
+}
+
+.actions button:hover {
+  transform: scale(1.05);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .user-container {
+    padding: 16px;
+  }
+
+  .user-table {
+    font-size: 12px;
+  }
+
+  .toolbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+/* ================= PREMIUM UI ADD-ON ================= */
+
+/* TABLE WRAPPER (glass effect) */
+.user-table-wrapper {
+  background: rgba(255,255,255,0.85);
+  backdrop-filter: blur(12px);
+  border-radius: 18px;
+  padding: 14px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+/* TABLE HEADER IMPROVE */
+.user-table th {
+  font-size: 13px;
+  text-transform: uppercase;
+  color: #6b7280 !important;
+  letter-spacing: 0.5px;
+}
+
+/* ROW HOVER SMOOTH */
+.user-table tbody tr {
+  transition: all 0.25s ease;
+}
+
+.user-table tbody tr:hover {
+  background: #f9fafb;
+  transform: scale(1.01);
+}
+
+/* DELETE BUTTON UPGRADE */
+.btn-delete {
+  background: linear-gradient(135deg, #ef4444, #dc2626) !important;
+  color: white;
+  border-radius: 10px;
+  padding: 6px 14px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.btn-delete:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(239,68,68,0.3);
+}
+
+/* STATUS BADGE POLISH */
+.status {
+  padding: 6px 12px;
+  font-size: 12px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+/* SEARCH INPUT UPGRADE */
+.toolbar input {
+  border-radius: 12px;
+  padding: 10px 14px;
+  transition: 0.25s;
+}
+
+.toolbar input:focus {
+  border-color: #16a34a;
+  box-shadow: 0 0 0 2px rgba(22,163,74,0.2);
+}
+
+/* EMPTY STATE */
+.empty {
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+/* ================= SWEET ALERT THEME ================= */
+
+.swal2-popup {
+  border-radius: 14px !important;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.swal2-title {
+  font-size: 20px !important;
+}
+
+.swal2-confirm {
+  background: #16a34a !important;
+  border-radius: 8px !important;
+}
+
+.swal2-cancel {
+  background: #ef4444 !important;
+  border-radius: 8px !important;
+}

@@ -1,0 +1,229 @@
+/* ===== CONTAINER ===== */
+.container{
+  max-width:1000px;
+  margin:30px auto;
+  padding:0 20px;
+}
+
+/* ===== CARD ===== */
+.card{
+  background:#fff;
+  border-radius:14px;
+  padding:25px;
+  margin-bottom:25px;
+  border:1px solid #e5e7eb;
+  box-shadow:0 6px 18px rgba(0,0,0,.06);
+  transition:.25s;
+}
+
+.card:hover{
+  transform:translateY(-3px);
+}
+
+/* ===== TITLES ===== */
+h2{
+  /* border-left:5px solid #16a34a; */
+  padding-left:10px;
+  margin-bottom:20px;
+  font-size:22px;
+}
+
+/* ===== PROFILE GRID ===== */
+.profile-grid{
+  display:grid;
+  grid-template-columns:160px 1fr; /* reduced image space */
+  gap:25px;
+  align-items:start;
+}
+
+/* ===== PROFILE IMAGE ===== */
+.photo-box{
+  display:flex;
+  justify-content:center;
+  align-items:flex-start;
+}
+
+.photo-box img{
+  width:120px;   /* reduced size */
+  height:120px;
+  border-radius:50%;
+  object-fit:cover;
+  border:4px solid #d1fae5;
+  box-shadow:0 6px 18px rgba(16,185,129,.2);
+}
+
+/* ===== FORM ===== */
+.form{
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+}
+
+.form input,
+.form select,
+textarea{
+  width:100%;
+  padding:12px;
+  border-radius:10px;
+  border:1px solid #ddd;
+  background:#f9fafb;
+  font-size:14px;
+  transition:.2s;
+}
+
+.form input:focus,
+.form select:focus,
+textarea:focus{
+  outline:none;
+  border-color:#16a34a;
+  background:#fff;
+  box-shadow:0 0 0 3px rgba(16,185,129,.15);
+}
+
+/* ===== BUTTON ===== */
+.btn{
+  margin-top:10px;
+  padding:12px;
+  border-radius:10px;
+  font-weight:600;
+  font-size:14px;
+  cursor:pointer;
+  border:none;
+  transition:.25s;
+  width:fit-content;
+}
+
+/* SAVE BUTTON */
+.btn-save{
+  background:#16a34a;
+  color:#fff;
+}
+
+.btn-save:hover{
+  background:#15803d;
+  transform:translateY(-2px);
+  box-shadow:0 8px 18px rgba(22,163,74,.3);
+}
+
+/* ===== ADDRESS ===== */
+.address-form textarea{
+  min-height:90px;
+  resize:none;
+}
+
+/* ROW */
+.address-row{
+  display:flex;
+  gap:12px;
+  margin-top:10px;
+}
+
+.address-row select{
+  flex:1;
+  padding:12px;
+  border-radius:10px;
+  border:1px solid #ddd;
+  background:#f9fafb;
+}
+
+/* ADD BUTTON */
+.btn-add{
+  background:#22c55e;
+  color:white;
+  padding:12px 18px;
+}
+
+.btn-add:hover{
+  background:#16a34a;
+  transform:translateY(-2px);
+  box-shadow:0 8px 18px rgba(34,197,94,.3);
+}
+
+/* ===== ADDRESS LIST ===== */
+.address-list{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:16px;
+  margin-top:20px;
+}
+
+/* ===== ADDRESS CARD ===== */
+.address-card{
+  background:#fff;
+  border-radius:12px;
+  padding:16px;
+  border:1px solid #eee;
+  position:relative;
+  transition:.25s;
+}
+
+.address-card:hover{
+  transform:translateY(-3px);
+  box-shadow:0 10px 20px rgba(0,0,0,.06);
+}
+
+/* BADGE */
+.badge{
+  position:absolute;
+  top:12px;
+  right:12px;
+  background:#16a34a;
+  color:#fff;
+  font-size:11px;
+  padding:4px 10px;
+  border-radius:20px;
+}
+
+/* TEXT */
+.address-card p{
+  margin-top:10px;
+  font-size:14px;
+  color:#555;
+}
+
+/* DELETE */
+.delete{
+  margin-top:10px;
+  border:none;
+  background:#ef4444;
+  color:white;
+  padding:8px 14px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.delete:hover{
+  background:#dc2626;
+  transform:scale(1.05);
+}
+
+/* EMPTY */
+.empty{
+  color:#777;
+  text-align:center;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:768px){
+
+  .profile-grid{
+    grid-template-columns:1fr;
+    text-align:center;
+  }
+
+  .photo-box img{
+    margin-bottom:10px;
+  }
+
+  .btn{
+    width:100%;
+  }
+
+  .address-row{
+    flex-direction:column;
+  }
+
+  .address-row button{
+    width:100%;
+  }
+}

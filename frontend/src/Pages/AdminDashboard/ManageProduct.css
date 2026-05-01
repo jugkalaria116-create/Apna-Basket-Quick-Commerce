@@ -1,0 +1,221 @@
+/* ================= PAGE ================= */
+.manage-product-page {
+  padding: 24px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e6f4ec, #f0fdf4);
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ================= TOP BAR ================= */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.page-title {
+  font-size: 30px;
+  font-weight: 800;
+  color: #064e3b;
+}
+
+/* DROPDOWN */
+.records-select {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.records-select select {
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  background: white;
+  cursor: pointer;
+}
+
+/* ================= TABLE WRAPPER ================= */
+.product-table-wrapper {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(14px);
+  border-radius: 20px;
+  padding: 16px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+  overflow-x: auto;
+}
+
+/* ================= TABLE ================= */
+.product-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* HEADER */
+.product-table th {
+  padding: 16px;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #6b7280;
+  border-bottom: 2px solid #e5e7eb;
+  letter-spacing: 0.5px;
+}
+
+/* BODY */
+.product-table td {
+  padding: 16px;
+  font-size: 14px;
+  color: #374151;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+/* ROW DESIGN */
+.product-table tbody tr {
+  transition: all 0.25s ease;
+  border-radius: 12px;
+}
+
+/* HOVER EFFECT */
+.product-table tbody tr:hover {
+  background: #f9fafb;
+  transform: scale(1.01);
+}
+
+/* ================= INPUT ================= */
+.product-table input,
+.product-table select {
+  width: 100%;
+  padding: 7px 10px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 13px;
+  outline: none;
+}
+
+.product-table input:focus,
+.product-table select:focus {
+  border-color: #16a34a;
+  box-shadow: 0 0 0 2px rgba(22, 163, 74, 0.2);
+}
+
+/* ================= BUTTONS ================= */
+.btn-edit,
+.btn-delete,
+.btn-save,
+.btn-cancel {
+  border: none;
+  padding: 6px 14px;
+  border-radius: 10px;
+  font-size: 13px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+/* EDIT */
+.btn-edit {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: white;
+  margin-right: 6px;
+}
+
+/* DELETE */
+.btn-delete {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  color: white;
+}
+
+/* SAVE */
+.btn-save {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+  margin-right: 6px;
+}
+
+/* CANCEL */
+.btn-cancel {
+  background: #e5e7eb;
+  color: #333;
+}
+
+/* BUTTON HOVER */
+.btn-edit:hover,
+.btn-delete:hover,
+.btn-save:hover,
+.btn-cancel:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* ================= EMPTY ================= */
+.empty {
+  text-align: center;
+  padding: 30px;
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+/* ================= PAGINATION ================= */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.pagination button {
+  background: linear-gradient(135deg, #16a34a, #059669);
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.pagination button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(22, 163, 74, 0.3);
+}
+
+.pagination button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.pagination span {
+  font-weight: 600;
+  color: #374151;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .manage-product-page {
+    padding: 16px;
+  }
+
+  .page-title {
+    font-size: 22px;
+  }
+
+  .product-table th,
+  .product-table td {
+    padding: 10px;
+    font-size: 12px;
+  }
+}
+.swal2-popup {
+  border-radius: 14px !important;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.swal2-confirm {
+  background: #16a34a !important;
+}
+
+.swal2-cancel {
+  background: #ef4444 !important;
+}

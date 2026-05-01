@@ -1,0 +1,309 @@
+/* ================= CONTAINER ================= */
+.checkout-container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  background: #f8f8f8;
+  min-height: 100vh;
+}
+
+.checkout-left {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.checkout-right {
+  flex: 1;
+}
+
+/* ================= CARD ================= */
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.card h2 {
+  margin-bottom: 15px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* ================= INPUT (FLOATING STYLE) ================= */
+.input-group {
+  position: relative;
+  margin-bottom: 18px;
+  width: 100%;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+  background: transparent;
+  transition: 0.3s;
+}
+
+.input-group label {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  background: #fff;
+  padding: 0 6px;
+  color: #888;
+  font-size: 13px;
+  pointer-events: none;
+  transition: 0.3s;
+}
+
+.input-group input:focus,
+.input-group input:valid {
+  border-color: #0c831f;
+}
+
+.input-group input:focus + label,
+.input-group input:valid + label {
+  top: -8px;
+  font-size: 11px;
+  color: #0c831f;
+}
+
+/* ================= ROW ================= */
+.input-row {
+  display: flex;
+  gap: 12px;
+}
+
+/* ================= PAYMENT ================= */
+.payment-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.payment-card {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.3s;
+  background: #fafafa;
+  font-size: 14px;
+}
+
+.payment-card input {
+  display: none;
+}
+
+.payment-card:hover {
+  border-color: #0c831f;
+}
+
+.payment-card.active {
+  border-color: #0c831f;
+  background: #e8f5e9;
+  color: #0c831f;
+  font-weight: 600;
+}
+
+/* ================= PAYMENT BOX ================= */
+.payment-box {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ================= SUMMARY ================= */
+.summary-item,
+.summary-row,
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.summary-row {
+  color: #555;
+}
+
+.summary-total {
+  font-weight: 600;
+  font-size: 16px;
+}
+
+/* ================= BUTTON ================= */
+.place-order-btn {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  background: #0c831f;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.place-order-btn:hover {
+  background: #0a6d1a;
+}
+
+/* ================= HR ================= */
+hr {
+  border: none;
+  border-top: 1px solid #eee;
+  margin: 15px 0;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .checkout-container {
+    flex-direction: column;
+  }
+
+  .input-row {
+    flex-direction: column;
+  }
+}
+.checkout-container {
+  display: flex;
+  gap: 24px;
+  padding: 30px;
+  background: #f5f7f5;
+}
+
+.checkout-left {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.checkout-right {
+  flex: 1;
+}
+
+.card {
+  background: white;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+}
+
+.card h2 {
+  margin-bottom: 16px;
+}
+
+.input-group {
+  position: relative;
+  margin-bottom: 16px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.input-group label {
+  position: absolute;
+  top: -8px;
+  left: 10px;
+  font-size: 12px;
+  background: white;
+  padding: 0 4px;
+}
+
+.input-row {
+  display: flex;
+  gap: 12px;
+}
+
+.payment-row {
+  display: flex;
+  gap: 10px;
+}
+
+.payment-card {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: center;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.payment-card.active {
+  border-color: green;
+  background: #e8f5e9;
+}
+
+.summary-item,
+.summary-row,
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.place-order-btn {
+  width: 100%;
+  padding: 12px;
+  background: green;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.input-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  resize: none;
+}
+/* SweetAlert Styling */
+.swal2-popup {
+  border-radius: 15px !important;
+  font-family: "Poppins", sans-serif;
+}
+
+.swal2-title {
+  font-size: 20px !important;
+  font-weight: 600;
+}
+
+.swal2-confirm {
+  background-color: #0c831f !important;
+  border-radius: 8px !important;
+}
+
+.swal2-icon.swal2-success {
+  border-color: #0c831f !important;
+  color: #0c831f !important;
+}
+
+.swal2-icon.swal2-error {
+  border-color: #ef4444 !important;
+  color: #ef4444 !important;
+}
+
+.swal2-icon.swal2-warning {
+  border-color: #f59e0b !important;
+  color: #f59e0b !important;
+}

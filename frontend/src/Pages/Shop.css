@@ -1,0 +1,291 @@
+/* ===== GLOBAL ===== */
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ===== LAYOUT ===== */
+.shop-layout {
+  display: flex;
+  gap: 24px;
+  padding: 20px 40px;
+  background: #f6f7fb;
+  min-height: 100vh;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+  width: 260px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  height: fit-content;
+  position: sticky;
+  top: 20px;
+}
+
+.sidebar h3 {
+  font-size: 18px;
+  margin-bottom: 16px;
+  color: #111827;
+}
+
+/* FILTER SECTION */
+.filter-section {
+  margin-bottom: 22px;
+}
+
+.filter-section h4 {
+  font-size: 14px;
+  margin-bottom: 10px;
+  color: #374151;
+}
+
+/* RADIO + CHECKBOX */
+.filter-section label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #4b5563;
+  cursor: pointer;
+}
+
+.filter-section input[type="radio"],
+.filter-section input[type="checkbox"] {
+  accent-color: #16a34a;
+  cursor: pointer;
+}
+
+/* RANGE SLIDER */
+.filter-section input[type="range"] {
+  width: 100%;
+  margin: 8px 0;
+  cursor: pointer;
+}
+
+/* PRICE TEXT */
+.filter-section p {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* PRICE BUTTONS */
+.filter-section button {
+  display: block;
+  width: 100%;
+  margin-bottom: 8px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+  background: #f9fafb;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.filter-section button:hover {
+  background: #16a34a;
+  color: #fff;
+}
+
+/* CLEAR BUTTON */
+.clear-btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #ef4444;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.clear-btn:hover {
+  background: #dc2626;
+}
+
+/* ===== RIGHT SIDE ===== */
+.shop-page {
+  flex: 1;
+}
+
+/* TITLE */
+.shop-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+/* ===== GRID ===== */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+
+/* ===== CARD ===== */
+.product-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 14px;
+  text-align: center;
+  border: 1px solid #f1f5f9;
+  transition: all 0.25s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* IMAGE */
+.product-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: contain;
+  margin-bottom: 8px;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.05);
+}
+
+/* NAME */
+.product-card h4 {
+  font-size: 14px;
+  font-weight: 500;
+  color: #1f2937;
+  margin: 6px 0;
+  min-height: 36px;
+}
+
+/* PRICE */
+.price {
+  font-size: 16px;
+  font-weight: 700;
+  color: #16a34a;
+  margin-bottom: 10px;
+}
+
+/* ===== ADD BUTTON ===== */
+.add-btn {
+  width: 100%;
+  padding: 8px;
+  border-radius: 8px;
+  border: 2px solid #16a34a;
+  background: #ffffff;
+  color: #16a34a;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.add-btn:hover {
+  background: #16a34a;
+  color: #ffffff;
+}
+
+/* ADDED STATE */
+.add-btn.added {
+  background: #16a34a;
+  color: #ffffff;
+  transform: scale(1.05);
+  animation: pop 0.25s ease;
+}
+
+@keyframes pop {
+  0% { transform: scale(0.9); }
+  100% { transform: scale(1.05); }
+}
+
+/* ===== ANIMATION ===== */
+.fade-in {
+  opacity: 0;
+  transform: translateY(15px);
+  animation: fadeUp 0.4s ease forwards;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== PAGINATION ===== */
+.pagination {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+}
+
+.pagination span {
+  font-weight: 600;
+}
+
+.pagination button {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pagination button:hover {
+  background: #111;
+  color: #fff;
+}
+
+.pagination button:disabled {
+  background: #e5e7eb;
+  color: #9ca3af;
+  cursor: not-allowed;
+}
+
+/* ===== LOADING ===== */
+.loading {
+  text-align: center;
+  margin-top: 80px;
+  font-size: 18px;
+  color: #6b7280;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1200px) {
+  .product-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 1024px) {
+  .shop-layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    position: relative;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .shop-layout {
+    padding: 10px;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

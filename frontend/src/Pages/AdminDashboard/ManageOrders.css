@@ -1,0 +1,165 @@
+/* PAGE */
+.admin-orders-page {
+  padding: 24px;
+  background: linear-gradient(135deg, #ecfdf5, #f0fdf4);
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* TITLE */
+.admin-orders-title {
+  font-size: 28px;
+  font-weight: 800;
+  color: #065f46;
+}
+
+/* TOP BAR */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+/* TABLE WRAPPER */
+.orders-table-wrapper {
+  overflow-x: auto;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* TABLE */
+.admin-orders-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* HEADER */
+.admin-orders-table th {
+  padding: 14px;
+  text-align: left;
+  font-size: 13px;
+  color: #666;
+  border-bottom: 2px solid #eee;
+}
+
+/* BODY */
+.admin-orders-table td {
+  padding: 14px;
+  border-bottom: 1px solid #f1f1f1;
+  font-size: 14px;
+}
+
+/* ROW HOVER */
+.admin-orders-table tbody tr:hover {
+  background: #f9fafb;
+  transform: scale(1.01);
+  transition: 0.2s;
+}
+
+/* CUSTOMER */
+.customer-name {
+  font-weight: 600;
+  color: #111;
+}
+
+/* ORDER ID */
+.order-id {
+  font-weight: 700;
+  color: #16a34a;
+}
+
+/* ITEMS */
+.order-items {
+  padding-left: 18px;
+}
+
+.order-items li {
+  font-size: 13px;
+  color: #555;
+}
+
+/* PRICE */
+.price {
+  font-weight: 700;
+  color: #059669;
+}
+
+/* PAYMENT METHOD */
+.payment-method {
+  background: #eef2ff;
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* STATUS BADGES */
+.status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  color: white;
+}
+
+.status.completed {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+}
+
+.status.pending {
+  background: linear-gradient(135deg, #f59e0b, #fbbf24);
+}
+
+/* EMPTY */
+.orders-empty {
+  text-align: center;
+  padding: 30px;
+  color: #888;
+}
+
+/* PAGINATION */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.pagination button {
+  background: linear-gradient(135deg, #16a34a, #059669);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pagination button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(22, 163, 74, 0.3);
+}
+
+.pagination button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.pagination span {
+  font-weight: 600;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .admin-orders-table {
+    font-size: 12px;
+  }
+
+  .admin-orders-title {
+    font-size: 22px;
+  }
+}

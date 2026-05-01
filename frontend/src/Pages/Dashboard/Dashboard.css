@@ -1,0 +1,181 @@
+/* =========================
+   ROOT COLORS
+========================= */
+:root {
+  --primary: #16a34a;
+  --primary-dark: #15803d;
+  --bg-main: #f0fdf4;
+  --bg-card: #ffffff;
+  --bg-hover: #dcfce7;
+  --text-main: #111827;
+  --text-soft: #6b7280;
+  --border: #e5e7eb;
+}
+
+/* =========================
+   DASHBOARD
+========================= */
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+  background: var(--bg-main);
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+.sidebar {
+  width: 240px;
+  background: #f9fafb;
+  padding: 20px 15px;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid var(--border);
+  min-height: 100vh;
+}
+
+/* MENU */
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* MENU ITEM */
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 15px;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+/* ICON */
+.menu-item .icon {
+  font-size: 18px;
+}
+
+/* TEXT */
+.menu-item .text {
+  font-size: 15px;
+}
+
+/* HOVER */
+.menu-item:hover {
+  background: #e5e7eb;
+}
+
+/* ACTIVE */
+.menu-item.active {
+  background: var(--primary-dark);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(21,128,61,0.3);
+}
+
+/* LOGOUT */
+.logout {
+  margin-top: auto;
+  color: #dc2626;
+}
+
+.logout:hover {
+  background: #fee2e2;
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+.main {
+  flex: 1;
+  padding: 25px;
+}
+
+/* =========================
+   TOPBAR
+========================= */
+.topbar {
+  background: var(--bg-card);
+  padding: 16px 20px;
+  border-radius: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+/* =========================
+   CARD
+========================= */
+.card {
+  background: var(--bg-card);
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 20px;
+  border: 1px solid var(--border);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  transition: 0.25s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+/* =========================
+   BUTTON
+========================= */
+.btn {
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--primary-dark);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width:768px) {
+  .dashboard {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    overflow-x: auto;
+  }
+
+  .menu {
+    flex-direction: row;
+  }
+}
+/* ACTIVE ITEM FIX */
+.menu-item.active {
+  background: #15803d;
+  color: #ffffff !important;   /* 🔥 FORCE WHITE TEXT */
+  font-weight: 600;
+  box-shadow: 0 6px 16px rgba(21,128,61,0.3);
+}
+
+/* FORCE TEXT + ICON INSIDE ACTIVE */
+.menu-item.active .text,
+.menu-item.active span {
+  color: #ffffff !important;
+}
+
+/* ICON FIX */
+.menu-item.active .icon {
+  color: #ffffff !important;
+}

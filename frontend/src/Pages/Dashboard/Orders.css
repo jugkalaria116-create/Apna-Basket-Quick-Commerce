@@ -1,0 +1,153 @@
+/* 🌍 PAGE */
+.section {
+  padding: 30px;
+  background: linear-gradient(135deg, #f0f2f5, #e4ecf7);
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* 🧾 TITLE */
+.section h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  font-weight: bold;
+  color: #222;
+}
+
+/* 🔍 FILTER BAR */
+.filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.filters input,
+.filters select {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  outline: none;
+  font-size: 14px;
+  transition: 0.3s;
+  background: white;
+}
+
+.filters input:focus,
+.filters select:focus {
+  border-color: #0aad0a;
+  box-shadow: 0 0 6px rgba(10, 173, 10, 0.3);
+}
+
+/* 📊 TABLE */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  overflow: hidden;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* HEADER */
+.table thead {
+  background: #0aad0a;
+  color: white;
+}
+
+.table th {
+  padding: 12px;
+  text-align: left;
+  font-size: 14px;
+}
+
+/* ROW */
+.table td {
+  padding: 12px;
+  font-size: 14px;
+  border-bottom: 1px solid #eee;
+  transition: 0.3s;
+}
+
+/* ✨ HOVER ROW */
+.table tbody tr:hover {
+  background: #f1fff1;
+  transform: scale(1.01);
+  transition: 0.2s ease;
+}
+
+/* 🧾 ITEMS LIST */
+.table ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.table li {
+  font-size: 13px;
+  margin-bottom: 3px;
+}
+
+/* 💰 TOTAL */
+.table td:nth-child(7) {
+  font-weight: bold;
+  color: #222;
+}
+
+/* 🚦 STATUS COLORS */
+.pending {
+  color: #ff9800;
+  font-weight: bold;
+}
+
+.success {
+  color: #0aad0a;
+  font-weight: bold;
+}
+
+/* 🔄 PAGINATION */
+.pagination {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.pagination button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #0aad0a;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pagination button:hover {
+  background: #098f09;
+  transform: translateY(-2px);
+}
+
+.pagination button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+/* ✨ LOADING TEXT */
+.section p {
+  font-size: 16px;
+  color: #555;
+}
+
+/* 🎬 ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

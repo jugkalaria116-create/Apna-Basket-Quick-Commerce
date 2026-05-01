@@ -1,0 +1,363 @@
+/* ================= STATS CARDS ================= */
+
+.admin-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+/* CARD */
+.admin-card {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.admin-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* TEXT */
+.admin-card p {
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 8px;
+}
+
+/* NUMBER */
+.admin-card h3 {
+  font-size: 28px;
+  font-weight: 800;
+  color: #0c831f;
+}
+
+/* ================= TABS ================= */
+
+.admin-tabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.tab {
+  background: #e8efe8;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  color: #2f3e2f;
+  transition: 0.3s;
+}
+
+.tab:hover {
+  transform: scale(1.05);
+}
+
+.tab.active {
+  background: linear-gradient(135deg, #0c831f, #16a34a);
+  color: #ffffff;
+}
+
+/* ================= WELCOME ================= */
+
+.admin-welcome {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  padding: 26px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.admin-welcome h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #1f3d2b;
+}
+
+.admin-welcome p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1024px) {
+  .admin-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .admin-cards {
+    grid-template-columns: 1fr;
+  }
+}
+/* ================= STATS CARDS ================= */
+
+.admin-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.admin-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 22px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* HOVER EFFECT */
+.admin-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* ICON */
+.card-icon {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+/* TITLE */
+.admin-card p {
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 8px;
+}
+
+/* NUMBER */
+.admin-card h3 {
+  font-size: 28px;
+  font-weight: 800;
+  color: #0c831f;
+}
+
+/* BACKGROUND SHAPE */
+.admin-card::after {
+  content: "";
+  position: absolute;
+  width: 90px;
+  height: 90px;
+  background: rgba(12, 131, 31, 0.08);
+  border-radius: 50%;
+  top: -20px;
+  right: -20px;
+}
+
+/* ================= TABS ================= */
+
+.admin-tabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.tab {
+  background: #e8efe8;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.tab:hover {
+  transform: scale(1.05);
+}
+
+.tab.active {
+  background: linear-gradient(135deg, #0c831f, #16a34a);
+  color: white;
+}
+
+/* ================= WELCOME ================= */
+
+.admin-welcome {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  padding: 26px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.admin-welcome h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #1f3d2b;
+}
+
+.admin-welcome p {
+  font-size: 14px;
+  color: #555;
+}
+/* 🔹 Dashboard Section */
+.dashboard-section {
+  padding: 20px 30px;
+}
+
+/* 🔹 Graph Card */
+.graph-card {
+  width: 100%;
+  height: 420px;
+  background: #ffffff;
+
+  border-radius: 16px;
+  padding: 25px;
+
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+
+  transition: 0.3s ease;
+}
+
+.graph-card:hover {
+  transform: translateY(-3px);
+}
+
+/* 🔹 Title */
+.graph-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #2c2c2c;
+}
+
+/* 🔹 Fix canvas height */
+.graph-card canvas {
+  height: 300px !important;
+}
+
+/* 🔹 Responsive */
+@media (max-width: 768px) {
+  .graph-card {
+    height: auto;
+  }
+}
+
+/* 🔹 Dashboard Background */
+body {
+  background: #f4f6f9;
+}
+
+/* 🔹 Grid Layout */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  padding: 20px 30px;
+}
+
+/* 🔹 Graph Card */
+.graph-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 20px 25px;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+
+  position: relative;
+  overflow: hidden;
+}
+
+/* subtle gradient top border */
+.graph-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: linear-gradient(90deg, #4caf50, #2196f3);
+}
+
+/* hover */
+.graph-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* 🔹 Title */
+.graph-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #2c2c2c;
+}
+
+/* 🔹 Chart size fix */
+.graph-card canvas {
+  height: 260px !important;
+}
+
+/* 🔹 Responsive */
+@media (max-width: 1024px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1024px) {
+  .admin-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .admin-cards {
+    grid-template-columns: 1fr;
+  }
+}
+/* 🔥 Smooth animations */
+.graph-card canvas {
+  transition: 0.3s ease;
+}
+
+/* Hover glow */
+.graph-card:hover {
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* Card gradient border glow */
+.graph-card::before {
+  height: 6px;
+  background: linear-gradient(90deg, #4caf50, #ff9800, #2196f3);
+}
+
+/* Admin card hover glow */
+.admin-card:hover {
+  background: linear-gradient(135deg, #ffffff, #f9fff9);
+}
+
+/* Titles spacing */
+.graph-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Responsive tweak */
+@media (max-width: 768px) {
+  .dashboard-grid {
+    padding: 10px;
+    gap: 15px;
+  }
+}

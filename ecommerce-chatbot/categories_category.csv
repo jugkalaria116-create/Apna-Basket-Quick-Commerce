@@ -1,0 +1,13 @@
+﻿id,name,description,category_image
+1,"Dairy, Bread & Eggs","Milk, bread, butter, cheese, curd, eggs, and other daily dairy needs.",image/dairy-products.png
+2,Fruits & Vegetables,"Fresh fruits, green vegetables, leafy veggies, and seasonal produce.",image/fruits.png
+3,Cold Drinks & Juices,"Soft drinks, fruit juices, energy drinks, soda, and packaged beverages.",image/soft-drink.png
+4,Snacks & Munchies,"Chips, namkeen, biscuits, popcorn, and ready-to-eat snacks.",image/snack.png
+5,Breakfast & Instant Food,"Instant noodles, oats, cereals, ready meals, and breakfast items.",image/breakfast.png
+6,Bakery & Biscuits,"Cakes, cookies, breads, rusks, and bakery snacks.",image/bread.png
+7,"Tea, Coffee & Milk Drinks","Tea leaves, coffee powders, flavoured milk, and health drinks.",image/coffee-cup.png
+8,"Atta, Rice & Dal","Wheat flour, rice varieties, pulses, lentils, and grains.",image/wheat-sack.png
+9,"Masala, Oil & More","Spices, cooking oils, ghee, and essential kitchen ingredients.",image/masala-dosa.png
+10,Sauces & Spreads,"Ketchup, mayonnaise, jams, peanut butter, and cooking sauces.",image/hot-sauce.png
+11,Baby Care,"Baby food, diapers, wipes, and baby hygiene products.",image/feeding-bottle.png
+12,Pet Care,"Pet food, grooming products, and accessories for pets.",image/pet-food.png

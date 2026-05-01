@@ -1,0 +1,1201 @@
+﻿id,name,price,stock,image,created_at,category_id,category
+1,Wheat Flour 1kg,111,144,https://example.com/product/1.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+2,Chilli Sauce 1kg,32,90,https://example.com/product/2.jpg,05-03-2026 14:37,10,Sauces & Spreads
+3,Chana Dal 500g,409,38,https://example.com/product/3.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+4,Baby Lotion 500g,359,97,https://example.com/product/4.jpg,05-03-2026 14:37,11,Baby Care
+5,Lemon Soda 200g,33,136,https://example.com/product/5.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+6,Baby Wipes 100g,79,75,https://example.com/product/6.jpg,05-03-2026 14:37,11,Baby Care
+7,Tomato 1kg,378,89,https://example.com/product/7.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+8,Wheat Flour 200g,286,199,https://example.com/product/8.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+9,Chocolate Biscuit 1kg,294,138,https://example.com/product/9.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+10,Instant Noodles 100g,368,178,https://example.com/product/10.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+11,Green Tea 200g,495,200,https://example.com/product/11.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+12,Cooking Oil 100g,514,112,https://example.com/product/12.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+13,Milk 1L,593,145,https://example.com/product/13.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+14,Cooking Oil 500g,599,6,https://example.com/product/14.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+15,Wheat Flour 1kg,417,37,https://example.com/product/15.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+16,Mango Juice 200g,143,52,https://example.com/product/16.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+17,Upma Mix 200g,526,190,https://example.com/product/17.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+18,Cola 250g,439,151,https://example.com/product/18.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+19,Cornflakes 200g,140,155,https://example.com/product/19.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+20,Bhujia 250g,583,91,https://example.com/product/20.jpg,05-03-2026 14:37,4,Snacks & Munchies
+21,Cooking Oil 500g,380,4,https://example.com/product/21.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+22,Cupcake 1L,598,86,https://example.com/product/22.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+23,Popcorn 250g,413,82,https://example.com/product/23.jpg,05-03-2026 14:37,4,Snacks & Munchies
+24,Cupcake 250g,368,184,https://example.com/product/24.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+25,Baby Powder 500g,336,38,https://example.com/product/25.jpg,05-03-2026 14:37,11,Baby Care
+26,Toor Dal 1kg,466,99,https://example.com/product/26.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+27,Baby Powder 500g,546,108,https://example.com/product/27.jpg,05-03-2026 14:37,11,Baby Care
+28,Cold Coffee 200g,62,6,https://example.com/product/28.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+29,Muffin 500g,514,0,https://example.com/product/29.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+30,Lemon Soda 200g,327,193,https://example.com/product/30.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+31,Cooking Oil 250g,169,13,https://example.com/product/31.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+32,Energy Drink 1L,312,26,https://example.com/product/32.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+33,Cake Slice 200g,364,8,https://example.com/product/33.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+34,Chocolate Biscuit 500g,143,13,https://example.com/product/34.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+35,Oats 100g,324,159,https://example.com/product/35.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+36,Chilli Sauce 1L,390,42,https://example.com/product/36.jpg,05-03-2026 14:37,10,Sauces & Spreads
+37,Baby Shampoo 1kg,35,196,https://example.com/product/37.jpg,05-03-2026 14:37,11,Baby Care
+38,Baby Lotion 250g,289,82,https://example.com/product/38.jpg,05-03-2026 14:37,11,Baby Care
+39,Mayonnaise 500g,358,57,https://example.com/product/39.jpg,05-03-2026 14:37,10,Sauces & Spreads
+40,Tomato 250g,157,99,https://example.com/product/40.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+41,Marie Biscuit 1kg,45,17,https://example.com/product/41.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+42,Pet Shampoo 1kg,144,161,https://example.com/product/42.jpg,05-03-2026 14:37,12,Pet Care
+43,Brown Bread 250g,138,1,https://example.com/product/43.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+44,Baby Shampoo 1kg,133,183,https://example.com/product/44.jpg,05-03-2026 14:37,11,Baby Care
+45,Cold Coffee 100g,269,63,https://example.com/product/45.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+46,Baby Shampoo 100g,584,67,https://example.com/product/46.jpg,05-03-2026 14:37,11,Baby Care
+47,Coffee 1L,115,184,https://example.com/product/47.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+48,Pet Shampoo 250g,172,58,https://example.com/product/48.jpg,05-03-2026 14:37,12,Pet Care
+49,Nachos 100g,129,113,https://example.com/product/49.jpg,05-03-2026 14:37,4,Snacks & Munchies
+50,Turmeric Powder 250g,117,134,https://example.com/product/50.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+51,Mango Juice 250g,234,96,https://example.com/product/51.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+52,Peanut Butter 500g,482,104,https://example.com/product/52.jpg,05-03-2026 14:37,10,Sauces & Spreads
+53,Cat Food 250g,80,200,https://example.com/product/53.jpg,05-03-2026 14:37,12,Pet Care
+54,Curd 1kg,577,19,https://example.com/product/54.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+55,Baby Lotion 1L,560,26,https://example.com/product/55.jpg,05-03-2026 14:37,11,Baby Care
+56,Salted Peanuts 100g,462,136,https://example.com/product/56.jpg,05-03-2026 14:37,4,Snacks & Munchies
+57,Baby Soap 200g,486,127,https://example.com/product/57.jpg,05-03-2026 14:37,11,Baby Care
+58,Wheat Flour 500g,496,12,https://example.com/product/58.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+59,Baby Wipes 1L,478,192,https://example.com/product/59.jpg,05-03-2026 14:37,11,Baby Care
+60,Peanut Butter 200g,562,188,https://example.com/product/60.jpg,05-03-2026 14:37,10,Sauces & Spreads
+61,Salted Peanuts 200g,587,159,https://example.com/product/61.jpg,05-03-2026 14:37,4,Snacks & Munchies
+62,Chilli Sauce 1L,475,183,https://example.com/product/62.jpg,05-03-2026 14:37,10,Sauces & Spreads
+63,Lemon Soda 250g,206,58,https://example.com/product/63.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+64,Curd 1kg,282,106,https://example.com/product/64.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+65,Cola 200g,77,161,https://example.com/product/65.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+66,Chana Dal 1L,63,174,https://example.com/product/66.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+67,Dog Biscuits 500g,57,106,https://example.com/product/67.jpg,05-03-2026 14:37,12,Pet Care
+68,Marie Biscuit 500g,95,110,https://example.com/product/68.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+69,Baby Shampoo 500g,554,43,https://example.com/product/69.jpg,05-03-2026 14:37,11,Baby Care
+70,Dog Food 250g,241,183,https://example.com/product/70.jpg,05-03-2026 14:37,12,Pet Care
+71,Upma Mix 250g,482,36,https://example.com/product/71.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+72,Mayonnaise 200g,308,144,https://example.com/product/72.jpg,05-03-2026 14:37,10,Sauces & Spreads
+73,Milk 250g,381,85,https://example.com/product/73.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+74,Baby Shampoo 100g,460,19,https://example.com/product/74.jpg,05-03-2026 14:37,11,Baby Care
+75,Chana Dal 250g,165,197,https://example.com/product/75.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+76,Baby Lotion 200g,550,162,https://example.com/product/76.jpg,05-03-2026 14:37,11,Baby Care
+77,Cornflakes 100g,498,69,https://example.com/product/77.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+78,Salt 100g,151,8,https://example.com/product/78.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+79,Lemon Soda 500g,92,83,https://example.com/product/79.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+80,Baby Soap 100g,40,172,https://example.com/product/80.jpg,05-03-2026 14:37,11,Baby Care
+81,Baby Wipes 500g,229,194,https://example.com/product/81.jpg,05-03-2026 14:37,11,Baby Care
+82,Potato Chips 1kg,568,185,https://example.com/product/82.jpg,05-03-2026 14:37,4,Snacks & Munchies
+83,Instant Noodles 1L,427,134,https://example.com/product/83.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+84,Mango Juice 100g,172,42,https://example.com/product/84.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+85,Dog Food 1L,598,52,https://example.com/product/85.jpg,05-03-2026 14:37,12,Pet Care
+86,Cake Slice 250g,32,72,https://example.com/product/86.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+87,Cold Coffee 1L,349,103,https://example.com/product/87.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+88,Tomato Ketchup 200g,350,184,https://example.com/product/88.jpg,05-03-2026 14:37,10,Sauces & Spreads
+89,Butter 250g,215,81,https://example.com/product/89.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+90,Cupcake 250g,401,33,https://example.com/product/90.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+91,Pet Shampoo 1L,499,67,https://example.com/product/91.jpg,05-03-2026 14:37,12,Pet Care
+92,Energy Drink 1L,573,142,https://example.com/product/92.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+93,Energy Drink 500g,507,193,https://example.com/product/93.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+94,Baby Powder 1L,489,105,https://example.com/product/94.jpg,05-03-2026 14:37,11,Baby Care
+95,Oats 500g,409,91,https://example.com/product/95.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+96,Chocolate Biscuit 1L,274,80,https://example.com/product/96.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+97,Cat Litter 200g,520,189,https://example.com/product/97.jpg,05-03-2026 14:37,12,Pet Care
+98,Brown Bread 500g,398,146,https://example.com/product/98.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+99,Cat Litter 1kg,119,43,https://example.com/product/99.jpg,05-03-2026 14:37,12,Pet Care
+100,Cat Food 1L,350,154,https://example.com/product/100.jpg,05-03-2026 14:37,12,Pet Care
+101,Muffin 1L,469,14,https://example.com/product/101.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+102,Onion 100g,107,137,https://example.com/product/102.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+103,Cooking Oil 1kg,227,196,https://example.com/product/103.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+104,Lemon Soda 1L,515,19,https://example.com/product/104.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+105,Turmeric Powder 500g,509,151,https://example.com/product/105.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+106,Salt 200g,555,88,https://example.com/product/106.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+107,Cake Slice 1L,482,137,https://example.com/product/107.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+108,Turmeric Powder 1L,154,72,https://example.com/product/108.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+109,Baby Shampoo 500g,380,118,https://example.com/product/109.jpg,05-03-2026 14:37,11,Baby Care
+110,Chocolate Biscuit 1kg,476,39,https://example.com/product/110.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+111,Cornflakes 1L,82,3,https://example.com/product/111.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+112,Dog Food 100g,598,193,https://example.com/product/112.jpg,05-03-2026 14:37,12,Pet Care
+113,Moong Dal 200g,424,136,https://example.com/product/113.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+114,Upma Mix 1L,533,28,https://example.com/product/114.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+115,Mango 500g,308,126,https://example.com/product/115.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+116,Cheese 200g,107,193,https://example.com/product/116.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+117,Black Tea 1kg,554,149,https://example.com/product/117.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+118,Dog Food 200g,100,180,https://example.com/product/118.jpg,05-03-2026 14:37,12,Pet Care
+119,Milk 250g,319,47,https://example.com/product/119.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+120,Curd 1kg,156,81,https://example.com/product/120.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+121,Butter 250g,227,144,https://example.com/product/121.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+122,Bhujia 1L,326,104,https://example.com/product/122.jpg,05-03-2026 14:37,4,Snacks & Munchies
+123,Chocolate Spread 100g,102,58,https://example.com/product/123.jpg,05-03-2026 14:37,10,Sauces & Spreads
+124,Chilli Sauce 1L,41,49,https://example.com/product/124.jpg,05-03-2026 14:37,10,Sauces & Spreads
+125,Upma Mix 250g,73,70,https://example.com/product/125.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+126,Onion 1kg,513,167,https://example.com/product/126.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+127,Tomato 200g,116,71,https://example.com/product/127.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+128,Basmati Rice 1kg,370,65,https://example.com/product/128.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+129,Cupcake 500g,332,2,https://example.com/product/129.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+130,Curd 200g,536,166,https://example.com/product/130.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+131,Toor Dal 100g,571,98,https://example.com/product/131.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+132,Red Chilli Powder 100g,174,66,https://example.com/product/132.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+133,Muffin 500g,45,101,https://example.com/product/133.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+134,Carrot 100g,597,87,https://example.com/product/134.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+135,Mayonnaise 1L,476,99,https://example.com/product/135.jpg,05-03-2026 14:37,10,Sauces & Spreads
+136,Green Tea 100g,201,105,https://example.com/product/136.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+137,Energy Drink 250g,470,103,https://example.com/product/137.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+138,Upma Mix 100g,391,11,https://example.com/product/138.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+139,Cat Litter 500g,353,137,https://example.com/product/139.jpg,05-03-2026 14:37,12,Pet Care
+140,Dog Biscuits 500g,506,58,https://example.com/product/140.jpg,05-03-2026 14:37,12,Pet Care
+141,Muffin 500g,461,153,https://example.com/product/141.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+142,Mango 1kg,323,162,https://example.com/product/142.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+143,Potato 250g,330,163,https://example.com/product/143.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+144,Marie Biscuit 1kg,526,5,https://example.com/product/144.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+145,Eggs 250g,501,5,https://example.com/product/145.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+146,Baby Lotion 500g,131,110,https://example.com/product/146.jpg,05-03-2026 14:37,11,Baby Care
+147,Baby Soap 200g,226,180,https://example.com/product/147.jpg,05-03-2026 14:37,11,Baby Care
+148,Milk 500g,121,109,https://example.com/product/148.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+149,Cold Coffee 500g,130,164,https://example.com/product/149.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+150,Potato 1L,233,9,https://example.com/product/150.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+151,Moong Dal 1L,274,29,https://example.com/product/151.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+152,Green Tea 200g,91,19,https://example.com/product/152.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+153,Nachos 1kg,144,22,https://example.com/product/153.jpg,05-03-2026 14:37,4,Snacks & Munchies
+154,Paneer 200g,308,46,https://example.com/product/154.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+155,Instant Noodles 1kg,20,96,https://example.com/product/155.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+156,Marie Biscuit 100g,30,87,https://example.com/product/156.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+157,Dog Biscuits 1kg,137,195,https://example.com/product/157.jpg,05-03-2026 14:37,12,Pet Care
+158,Baby Shampoo 1kg,240,23,https://example.com/product/158.jpg,05-03-2026 14:37,11,Baby Care
+159,Milk Drink 250g,73,177,https://example.com/product/159.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+160,Cheese 100g,154,122,https://example.com/product/160.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+161,Salt 500g,378,48,https://example.com/product/161.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+162,Chocolate Spread 500g,281,111,https://example.com/product/162.jpg,05-03-2026 14:37,10,Sauces & Spreads
+163,Basmati Rice 250g,586,10,https://example.com/product/163.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+164,Cat Food 250g,228,87,https://example.com/product/164.jpg,05-03-2026 14:37,12,Pet Care
+165,Coffee 250g,509,173,https://example.com/product/165.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+166,Basmati Rice 1L,274,8,https://example.com/product/166.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+167,Cooking Oil 250g,558,142,https://example.com/product/167.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+168,Dog Biscuits 250g,139,130,https://example.com/product/168.jpg,05-03-2026 14:37,12,Pet Care
+169,Cornflakes 500g,333,103,https://example.com/product/169.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+170,Salt 250g,407,186,https://example.com/product/170.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+171,Brown Bread 1kg,389,146,https://example.com/product/171.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+172,Pet Shampoo 250g,503,182,https://example.com/product/172.jpg,05-03-2026 14:37,12,Pet Care
+173,Cold Coffee 200g,478,86,https://example.com/product/173.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+174,Cornflakes 500g,118,71,https://example.com/product/174.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+175,Cake Slice 1L,176,12,https://example.com/product/175.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+176,Tomato Ketchup 100g,193,136,https://example.com/product/176.jpg,05-03-2026 14:37,10,Sauces & Spreads
+177,Lemon Soda 100g,322,195,https://example.com/product/177.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+178,Poha 200g,180,193,https://example.com/product/178.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+179,Moong Dal 500g,559,17,https://example.com/product/179.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+180,Potato 500g,236,133,https://example.com/product/180.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+181,Paneer 100g,515,88,https://example.com/product/181.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+182,Cat Litter 100g,554,89,https://example.com/product/182.jpg,05-03-2026 14:37,12,Pet Care
+183,Apple 250g,537,190,https://example.com/product/183.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+184,Tomato Ketchup 200g,443,146,https://example.com/product/184.jpg,05-03-2026 14:37,10,Sauces & Spreads
+185,Wheat Flour 200g,196,30,https://example.com/product/185.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+186,Chocolate Biscuit 200g,286,34,https://example.com/product/186.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+187,Eggs 250g,361,84,https://example.com/product/187.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+188,Butter 1kg,518,107,https://example.com/product/188.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+189,Mango 100g,467,23,https://example.com/product/189.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+190,Bhujia 250g,496,64,https://example.com/product/190.jpg,05-03-2026 14:37,4,Snacks & Munchies
+191,Cold Coffee 1kg,42,62,https://example.com/product/191.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+192,Lemon Soda 1L,115,26,https://example.com/product/192.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+193,Tomato 100g,125,100,https://example.com/product/193.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+194,Orange Juice 1L,468,45,https://example.com/product/194.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+195,Mango 1kg,431,20,https://example.com/product/195.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+196,Apple 200g,214,81,https://example.com/product/196.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+197,Chocolate Spread 1kg,94,135,https://example.com/product/197.jpg,05-03-2026 14:37,10,Sauces & Spreads
+198,Mango 1kg,32,113,https://example.com/product/198.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+199,Cat Food 100g,273,100,https://example.com/product/199.jpg,05-03-2026 14:37,12,Pet Care
+200,Mango Juice 100g,128,103,https://example.com/product/200.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+201,Upma Mix 200g,119,141,https://example.com/product/201.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+202,Garam Masala 250g,349,15,https://example.com/product/202.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+203,Cat Food 1kg,586,121,https://example.com/product/203.jpg,05-03-2026 14:37,12,Pet Care
+204,Chana Dal 500g,267,128,https://example.com/product/204.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+205,Baby Soap 1L,74,5,https://example.com/product/205.jpg,05-03-2026 14:37,11,Baby Care
+206,Bhujia 1kg,54,186,https://example.com/product/206.jpg,05-03-2026 14:37,4,Snacks & Munchies
+207,Lemon Soda 250g,569,134,https://example.com/product/207.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+208,Muffin 100g,515,28,https://example.com/product/208.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+209,Carrot 250g,599,72,https://example.com/product/209.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+210,Cake Slice 100g,64,65,https://example.com/product/210.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+211,Cupcake 1L,464,134,https://example.com/product/211.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+212,Marie Biscuit 250g,530,97,https://example.com/product/212.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+213,Marie Biscuit 100g,186,77,https://example.com/product/213.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+214,Cooking Oil 1L,75,59,https://example.com/product/214.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+215,Lemon Soda 250g,464,75,https://example.com/product/215.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+216,Dog Biscuits 1kg,108,55,https://example.com/product/216.jpg,05-03-2026 14:37,12,Pet Care
+217,Dog Biscuits 250g,23,137,https://example.com/product/217.jpg,05-03-2026 14:37,12,Pet Care
+218,Nachos 100g,230,44,https://example.com/product/218.jpg,05-03-2026 14:37,4,Snacks & Munchies
+219,Cupcake 200g,309,194,https://example.com/product/219.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+220,Chana Dal 200g,221,85,https://example.com/product/220.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+221,Oats 1L,309,127,https://example.com/product/221.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+222,Poha 200g,198,13,https://example.com/product/222.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+223,Baby Wipes 100g,591,104,https://example.com/product/223.jpg,05-03-2026 14:37,11,Baby Care
+224,Peanut Butter 200g,251,121,https://example.com/product/224.jpg,05-03-2026 14:37,10,Sauces & Spreads
+225,Upma Mix 250g,90,10,https://example.com/product/225.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+226,Cupcake 500g,378,142,https://example.com/product/226.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+227,Cake Slice 500g,161,158,https://example.com/product/227.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+228,Mango 100g,365,89,https://example.com/product/228.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+229,Cold Coffee 1kg,298,195,https://example.com/product/229.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+230,Potato 200g,511,93,https://example.com/product/230.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+231,Salted Peanuts 1kg,274,71,https://example.com/product/231.jpg,05-03-2026 14:37,4,Snacks & Munchies
+232,Eggs 200g,456,162,https://example.com/product/232.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+233,Baby Lotion 200g,540,170,https://example.com/product/233.jpg,05-03-2026 14:37,11,Baby Care
+234,Moong Dal 100g,83,168,https://example.com/product/234.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+235,Nachos 100g,67,141,https://example.com/product/235.jpg,05-03-2026 14:37,4,Snacks & Munchies
+236,Apple 250g,28,128,https://example.com/product/236.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+237,Green Tea 1kg,297,136,https://example.com/product/237.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+238,Black Tea 100g,581,197,https://example.com/product/238.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+239,Pet Shampoo 250g,455,123,https://example.com/product/239.jpg,05-03-2026 14:37,12,Pet Care
+240,Wheat Flour 200g,497,150,https://example.com/product/240.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+241,Baby Wipes 1kg,450,80,https://example.com/product/241.jpg,05-03-2026 14:37,11,Baby Care
+242,Curd 1kg,598,139,https://example.com/product/242.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+243,Baby Shampoo 100g,525,189,https://example.com/product/243.jpg,05-03-2026 14:37,11,Baby Care
+244,Lemon Soda 200g,425,44,https://example.com/product/244.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+245,Oats 1L,75,164,https://example.com/product/245.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+246,Carrot 1L,349,195,https://example.com/product/246.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+247,Cooking Oil 500g,120,87,https://example.com/product/247.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+248,Potato Chips 1L,569,189,https://example.com/product/248.jpg,05-03-2026 14:37,4,Snacks & Munchies
+249,Milk 100g,272,66,https://example.com/product/249.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+250,Instant Noodles 1kg,61,168,https://example.com/product/250.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+251,Upma Mix 200g,381,127,https://example.com/product/251.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+252,Milk Drink 250g,139,73,https://example.com/product/252.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+253,Popcorn 500g,518,32,https://example.com/product/253.jpg,05-03-2026 14:37,4,Snacks & Munchies
+254,Tomato 1kg,153,58,https://example.com/product/254.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+255,Black Tea 1L,22,171,https://example.com/product/255.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+256,Cooking Oil 1kg,599,124,https://example.com/product/256.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+257,Baby Lotion 1kg,159,135,https://example.com/product/257.jpg,05-03-2026 14:37,11,Baby Care
+258,Cooking Oil 250g,144,33,https://example.com/product/258.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+259,Cold Coffee 200g,92,111,https://example.com/product/259.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+260,Salt 1kg,582,191,https://example.com/product/260.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+261,Dog Food 500g,503,166,https://example.com/product/261.jpg,05-03-2026 14:37,12,Pet Care
+262,Milk Drink 1L,143,4,https://example.com/product/262.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+263,Salt 200g,404,133,https://example.com/product/263.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+264,Cat Food 250g,81,101,https://example.com/product/264.jpg,05-03-2026 14:37,12,Pet Care
+265,Carrot 100g,351,24,https://example.com/product/265.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+266,Baby Wipes 100g,258,191,https://example.com/product/266.jpg,05-03-2026 14:37,11,Baby Care
+267,Muffin 500g,218,57,https://example.com/product/267.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+268,Salted Peanuts 200g,586,157,https://example.com/product/268.jpg,05-03-2026 14:37,4,Snacks & Munchies
+269,Energy Drink 200g,455,39,https://example.com/product/269.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+270,Cat Litter 500g,299,131,https://example.com/product/270.jpg,05-03-2026 14:37,12,Pet Care
+271,Curd 100g,467,77,https://example.com/product/271.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+272,Eggs 250g,391,36,https://example.com/product/272.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+273,Baby Soap 250g,170,194,https://example.com/product/273.jpg,05-03-2026 14:37,11,Baby Care
+274,Chana Dal 100g,496,166,https://example.com/product/274.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+275,Popcorn 250g,486,110,https://example.com/product/275.jpg,05-03-2026 14:37,4,Snacks & Munchies
+276,Potato Chips 1L,117,57,https://example.com/product/276.jpg,05-03-2026 14:37,4,Snacks & Munchies
+277,Pet Shampoo 250g,135,137,https://example.com/product/277.jpg,05-03-2026 14:37,12,Pet Care
+278,Cold Coffee 200g,149,131,https://example.com/product/278.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+279,Baby Soap 250g,352,10,https://example.com/product/279.jpg,05-03-2026 14:37,11,Baby Care
+280,Potato 1kg,52,154,https://example.com/product/280.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+281,Paneer 100g,533,74,https://example.com/product/281.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+282,Paneer 500g,118,43,https://example.com/product/282.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+283,Basmati Rice 200g,363,74,https://example.com/product/283.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+284,Baby Lotion 200g,102,51,https://example.com/product/284.jpg,05-03-2026 14:37,11,Baby Care
+285,Cola 200g,532,169,https://example.com/product/285.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+286,Cooking Oil 1L,237,67,https://example.com/product/286.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+287,Orange Juice 1L,525,92,https://example.com/product/287.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+288,Basmati Rice 500g,73,189,https://example.com/product/288.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+289,Paneer 1L,345,93,https://example.com/product/289.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+290,Chana Dal 1kg,129,163,https://example.com/product/290.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+291,Onion 1kg,348,83,https://example.com/product/291.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+292,Cold Coffee 500g,79,67,https://example.com/product/292.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+293,Salted Peanuts 100g,202,189,https://example.com/product/293.jpg,05-03-2026 14:37,4,Snacks & Munchies
+294,Energy Drink 100g,236,96,https://example.com/product/294.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+295,Bhujia 250g,310,57,https://example.com/product/295.jpg,05-03-2026 14:37,4,Snacks & Munchies
+296,Coffee 250g,393,66,https://example.com/product/296.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+297,Tomato 500g,79,77,https://example.com/product/297.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+298,Energy Drink 250g,25,21,https://example.com/product/298.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+299,Oats 250g,359,36,https://example.com/product/299.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+300,Baby Soap 1L,112,9,https://example.com/product/300.jpg,05-03-2026 14:37,11,Baby Care
+301,Mango 250g,219,107,https://example.com/product/301.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+302,Baby Wipes 1kg,249,20,https://example.com/product/302.jpg,05-03-2026 14:37,11,Baby Care
+303,Butter 1kg,147,19,https://example.com/product/303.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+304,Milk 500g,407,141,https://example.com/product/304.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+305,Orange Juice 1kg,99,5,https://example.com/product/305.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+306,Dog Food 1kg,477,47,https://example.com/product/306.jpg,05-03-2026 14:37,12,Pet Care
+307,Chana Dal 500g,473,10,https://example.com/product/307.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+308,Poha 500g,57,42,https://example.com/product/308.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+309,Carrot 200g,365,77,https://example.com/product/309.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+310,Energy Drink 1kg,556,39,https://example.com/product/310.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+311,Pet Shampoo 200g,534,101,https://example.com/product/311.jpg,05-03-2026 14:37,12,Pet Care
+312,Tomato Ketchup 1kg,109,130,https://example.com/product/312.jpg,05-03-2026 14:37,10,Sauces & Spreads
+313,Cola 200g,240,89,https://example.com/product/313.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+314,Milk 250g,194,126,https://example.com/product/314.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+315,Milk 100g,444,139,https://example.com/product/315.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+316,Carrot 1kg,34,135,https://example.com/product/316.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+317,Peanut Butter 1kg,540,188,https://example.com/product/317.jpg,05-03-2026 14:37,10,Sauces & Spreads
+318,Cake Slice 500g,401,109,https://example.com/product/318.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+319,Bhujia 1L,209,78,https://example.com/product/319.jpg,05-03-2026 14:37,4,Snacks & Munchies
+320,Salted Peanuts 1kg,163,22,https://example.com/product/320.jpg,05-03-2026 14:37,4,Snacks & Munchies
+321,Carrot 1kg,373,158,https://example.com/product/321.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+322,Green Tea 500g,407,9,https://example.com/product/322.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+323,Apple 1kg,540,112,https://example.com/product/323.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+324,Coffee 200g,118,50,https://example.com/product/324.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+325,Upma Mix 100g,202,69,https://example.com/product/325.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+326,Toor Dal 200g,546,89,https://example.com/product/326.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+327,Muffin 200g,274,156,https://example.com/product/327.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+328,Chocolate Spread 200g,138,26,https://example.com/product/328.jpg,05-03-2026 14:37,10,Sauces & Spreads
+329,Chocolate Biscuit 500g,467,119,https://example.com/product/329.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+330,Dog Food 100g,529,112,https://example.com/product/330.jpg,05-03-2026 14:37,12,Pet Care
+331,Curd 1kg,503,91,https://example.com/product/331.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+332,Salt 500g,590,162,https://example.com/product/332.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+333,Popcorn 250g,118,72,https://example.com/product/333.jpg,05-03-2026 14:37,4,Snacks & Munchies
+334,Cooking Oil 100g,137,45,https://example.com/product/334.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+335,Dog Biscuits 500g,458,11,https://example.com/product/335.jpg,05-03-2026 14:37,12,Pet Care
+336,Chana Dal 250g,576,46,https://example.com/product/336.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+337,Mayonnaise 1kg,118,128,https://example.com/product/337.jpg,05-03-2026 14:37,10,Sauces & Spreads
+338,Baby Lotion 100g,277,48,https://example.com/product/338.jpg,05-03-2026 14:37,11,Baby Care
+339,Potato Chips 200g,110,164,https://example.com/product/339.jpg,05-03-2026 14:37,4,Snacks & Munchies
+340,Potato Chips 1kg,317,57,https://example.com/product/340.jpg,05-03-2026 14:37,4,Snacks & Munchies
+341,Salt 1kg,373,73,https://example.com/product/341.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+342,Dog Biscuits 1kg,35,135,https://example.com/product/342.jpg,05-03-2026 14:37,12,Pet Care
+343,Cake Slice 1L,367,58,https://example.com/product/343.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+344,Turmeric Powder 500g,149,95,https://example.com/product/344.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+345,Energy Drink 1L,438,113,https://example.com/product/345.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+346,Cornflakes 1L,99,91,https://example.com/product/346.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+347,Mango Juice 1kg,299,184,https://example.com/product/347.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+348,Cake Slice 250g,235,90,https://example.com/product/348.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+349,Brown Bread 1L,475,38,https://example.com/product/349.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+350,Milk 500g,373,174,https://example.com/product/350.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+351,Cooking Oil 200g,264,174,https://example.com/product/351.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+352,Marie Biscuit 200g,424,3,https://example.com/product/352.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+353,Milk Drink 1L,523,100,https://example.com/product/353.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+354,Baby Wipes 1L,403,175,https://example.com/product/354.jpg,05-03-2026 14:37,11,Baby Care
+355,Green Tea 100g,583,40,https://example.com/product/355.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+356,Cornflakes 200g,150,30,https://example.com/product/356.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+357,Chilli Sauce 500g,205,64,https://example.com/product/357.jpg,05-03-2026 14:37,10,Sauces & Spreads
+358,Brown Bread 250g,187,76,https://example.com/product/358.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+359,Salt 1L,276,175,https://example.com/product/359.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+360,Salt 250g,342,87,https://example.com/product/360.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+361,Baby Wipes 500g,42,108,https://example.com/product/361.jpg,05-03-2026 14:37,11,Baby Care
+362,Banana 100g,460,126,https://example.com/product/362.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+363,Cold Coffee 1kg,364,163,https://example.com/product/363.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+364,Cupcake 250g,339,104,https://example.com/product/364.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+365,Moong Dal 250g,127,115,https://example.com/product/365.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+366,Garam Masala 100g,168,112,https://example.com/product/366.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+367,Cornflakes 250g,392,149,https://example.com/product/367.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+368,Turmeric Powder 1L,314,63,https://example.com/product/368.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+369,Baby Shampoo 1L,381,188,https://example.com/product/369.jpg,05-03-2026 14:37,11,Baby Care
+370,Chocolate Spread 500g,152,57,https://example.com/product/370.jpg,05-03-2026 14:37,10,Sauces & Spreads
+371,Chocolate Biscuit 250g,125,41,https://example.com/product/371.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+372,Cold Coffee 100g,582,175,https://example.com/product/372.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+373,Mango Juice 1kg,390,26,https://example.com/product/373.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+374,Cupcake 250g,428,42,https://example.com/product/374.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+375,Popcorn 1L,430,125,https://example.com/product/375.jpg,05-03-2026 14:37,4,Snacks & Munchies
+376,Chocolate Spread 100g,71,32,https://example.com/product/376.jpg,05-03-2026 14:37,10,Sauces & Spreads
+377,Salted Peanuts 1kg,212,80,https://example.com/product/377.jpg,05-03-2026 14:37,4,Snacks & Munchies
+378,Green Tea 1L,308,53,https://example.com/product/378.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+379,Dog Food 500g,88,190,https://example.com/product/379.jpg,05-03-2026 14:37,12,Pet Care
+380,Garam Masala 250g,531,137,https://example.com/product/380.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+381,Pet Shampoo 200g,187,138,https://example.com/product/381.jpg,05-03-2026 14:37,12,Pet Care
+382,Black Tea 500g,121,100,https://example.com/product/382.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+383,Lemon Soda 500g,92,102,https://example.com/product/383.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+384,Carrot 500g,598,23,https://example.com/product/384.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+385,Potato 250g,171,151,https://example.com/product/385.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+386,Oats 250g,335,92,https://example.com/product/386.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+387,Energy Drink 500g,23,158,https://example.com/product/387.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+388,Red Chilli Powder 1L,170,166,https://example.com/product/388.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+389,Cornflakes 100g,357,77,https://example.com/product/389.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+390,Bhujia 200g,31,76,https://example.com/product/390.jpg,05-03-2026 14:37,4,Snacks & Munchies
+391,Chocolate Spread 1kg,447,108,https://example.com/product/391.jpg,05-03-2026 14:37,10,Sauces & Spreads
+392,Energy Drink 250g,238,173,https://example.com/product/392.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+393,Chana Dal 250g,52,83,https://example.com/product/393.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+394,Chocolate Biscuit 250g,467,21,https://example.com/product/394.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+395,Instant Noodles 200g,446,157,https://example.com/product/395.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+396,Coffee 200g,147,41,https://example.com/product/396.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+397,Instant Noodles 1L,421,193,https://example.com/product/397.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+398,Cold Coffee 100g,192,48,https://example.com/product/398.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+399,Paneer 250g,94,73,https://example.com/product/399.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+400,Cheese 1L,146,3,https://example.com/product/400.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+401,Banana 500g,401,74,https://example.com/product/401.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+402,Marie Biscuit 500g,202,116,https://example.com/product/402.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+403,Cornflakes 1kg,542,110,https://example.com/product/403.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+404,Mango Juice 100g,102,183,https://example.com/product/404.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+405,Red Chilli Powder 100g,247,95,https://example.com/product/405.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+406,Cheese 100g,486,5,https://example.com/product/406.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+407,Instant Noodles 1kg,261,178,https://example.com/product/407.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+408,Turmeric Powder 1kg,200,10,https://example.com/product/408.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+409,Dog Biscuits 250g,376,125,https://example.com/product/409.jpg,05-03-2026 14:37,12,Pet Care
+410,Wheat Flour 100g,175,136,https://example.com/product/410.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+411,Apple 1kg,272,70,https://example.com/product/411.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+412,Cupcake 500g,305,1,https://example.com/product/412.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+413,Tomato Ketchup 250g,127,102,https://example.com/product/413.jpg,05-03-2026 14:37,10,Sauces & Spreads
+414,Mayonnaise 200g,525,162,https://example.com/product/414.jpg,05-03-2026 14:37,10,Sauces & Spreads
+415,Cat Food 200g,384,192,https://example.com/product/415.jpg,05-03-2026 14:37,12,Pet Care
+416,Cake Slice 200g,309,122,https://example.com/product/416.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+417,Mayonnaise 100g,312,112,https://example.com/product/417.jpg,05-03-2026 14:37,10,Sauces & Spreads
+418,Black Tea 1kg,58,6,https://example.com/product/418.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+419,Cake Slice 500g,260,87,https://example.com/product/419.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+420,Bhujia 1L,322,124,https://example.com/product/420.jpg,05-03-2026 14:37,4,Snacks & Munchies
+421,Cooking Oil 250g,38,73,https://example.com/product/421.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+422,Cat Litter 1kg,247,177,https://example.com/product/422.jpg,05-03-2026 14:37,12,Pet Care
+423,Chocolate Spread 1L,386,137,https://example.com/product/423.jpg,05-03-2026 14:37,10,Sauces & Spreads
+424,Chocolate Spread 500g,458,46,https://example.com/product/424.jpg,05-03-2026 14:37,10,Sauces & Spreads
+425,Salted Peanuts 200g,592,39,https://example.com/product/425.jpg,05-03-2026 14:37,4,Snacks & Munchies
+426,Cat Food 1kg,511,8,https://example.com/product/426.jpg,05-03-2026 14:37,12,Pet Care
+427,Mayonnaise 1L,564,141,https://example.com/product/427.jpg,05-03-2026 14:37,10,Sauces & Spreads
+428,Orange Juice 1L,125,197,https://example.com/product/428.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+429,Baby Wipes 500g,449,121,https://example.com/product/429.jpg,05-03-2026 14:37,11,Baby Care
+430,Instant Noodles 500g,473,185,https://example.com/product/430.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+431,Potato Chips 1kg,508,190,https://example.com/product/431.jpg,05-03-2026 14:37,4,Snacks & Munchies
+432,Energy Drink 100g,420,165,https://example.com/product/432.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+433,Coffee 250g,536,152,https://example.com/product/433.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+434,Baby Shampoo 100g,122,117,https://example.com/product/434.jpg,05-03-2026 14:37,11,Baby Care
+435,Coffee 200g,455,137,https://example.com/product/435.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+436,Marie Biscuit 200g,400,27,https://example.com/product/436.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+437,Baby Lotion 1L,497,53,https://example.com/product/437.jpg,05-03-2026 14:37,11,Baby Care
+438,Bhujia 100g,590,167,https://example.com/product/438.jpg,05-03-2026 14:37,4,Snacks & Munchies
+439,Poha 1L,52,172,https://example.com/product/439.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+440,Mango 1L,553,73,https://example.com/product/440.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+441,Chocolate Spread 500g,486,34,https://example.com/product/441.jpg,05-03-2026 14:37,10,Sauces & Spreads
+442,Dog Biscuits 200g,571,43,https://example.com/product/442.jpg,05-03-2026 14:37,12,Pet Care
+443,Cheese 100g,457,100,https://example.com/product/443.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+444,Salt 500g,208,44,https://example.com/product/444.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+445,Dog Biscuits 250g,563,36,https://example.com/product/445.jpg,05-03-2026 14:37,12,Pet Care
+446,Baby Lotion 100g,213,46,https://example.com/product/446.jpg,05-03-2026 14:37,11,Baby Care
+447,Cornflakes 250g,269,82,https://example.com/product/447.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+448,Cooking Oil 250g,328,193,https://example.com/product/448.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+449,Peanut Butter 1kg,376,51,https://example.com/product/449.jpg,05-03-2026 14:37,10,Sauces & Spreads
+450,Basmati Rice 1kg,30,32,https://example.com/product/450.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+451,Mayonnaise 250g,591,1,https://example.com/product/451.jpg,05-03-2026 14:37,10,Sauces & Spreads
+452,Butter 1kg,504,189,https://example.com/product/452.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+453,Chilli Sauce 200g,67,115,https://example.com/product/453.jpg,05-03-2026 14:37,10,Sauces & Spreads
+454,Instant Noodles 100g,293,92,https://example.com/product/454.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+455,Green Tea 500g,502,19,https://example.com/product/455.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+456,Instant Noodles 200g,111,106,https://example.com/product/456.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+457,Apple 100g,350,70,https://example.com/product/457.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+458,Black Tea 250g,461,32,https://example.com/product/458.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+459,Mango 100g,529,45,https://example.com/product/459.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+460,Milk Drink 250g,232,46,https://example.com/product/460.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+461,Chocolate Biscuit 500g,194,111,https://example.com/product/461.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+462,Energy Drink 500g,224,174,https://example.com/product/462.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+463,Salted Peanuts 1L,268,36,https://example.com/product/463.jpg,05-03-2026 14:37,4,Snacks & Munchies
+464,Chocolate Spread 1kg,426,44,https://example.com/product/464.jpg,05-03-2026 14:37,10,Sauces & Spreads
+465,Cake Slice 1kg,20,179,https://example.com/product/465.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+466,Marie Biscuit 100g,32,68,https://example.com/product/466.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+467,Basmati Rice 500g,560,85,https://example.com/product/467.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+468,Instant Noodles 500g,282,102,https://example.com/product/468.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+469,Chocolate Spread 100g,498,0,https://example.com/product/469.jpg,05-03-2026 14:37,10,Sauces & Spreads
+470,Cold Coffee 1kg,211,145,https://example.com/product/470.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+471,Mayonnaise 250g,563,0,https://example.com/product/471.jpg,05-03-2026 14:37,10,Sauces & Spreads
+472,Dog Food 1kg,416,9,https://example.com/product/472.jpg,05-03-2026 14:37,12,Pet Care
+473,Turmeric Powder 200g,556,102,https://example.com/product/473.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+474,Toor Dal 500g,543,133,https://example.com/product/474.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+475,Wheat Flour 250g,100,181,https://example.com/product/475.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+476,Potato 1kg,571,142,https://example.com/product/476.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+477,Peanut Butter 100g,104,97,https://example.com/product/477.jpg,05-03-2026 14:37,10,Sauces & Spreads
+478,Moong Dal 500g,107,116,https://example.com/product/478.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+479,Cupcake 1kg,81,170,https://example.com/product/479.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+480,Cooking Oil 500g,287,11,https://example.com/product/480.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+481,Milk 500g,71,122,https://example.com/product/481.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+482,Onion 250g,211,57,https://example.com/product/482.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+483,Cold Coffee 250g,383,124,https://example.com/product/483.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+484,Baby Lotion 250g,39,187,https://example.com/product/484.jpg,05-03-2026 14:37,11,Baby Care
+485,Onion 100g,314,174,https://example.com/product/485.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+486,Garam Masala 1L,396,147,https://example.com/product/486.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+487,Muffin 500g,570,105,https://example.com/product/487.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+488,Milk 250g,512,178,https://example.com/product/488.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+489,Peanut Butter 200g,246,108,https://example.com/product/489.jpg,05-03-2026 14:37,10,Sauces & Spreads
+490,Chilli Sauce 200g,540,16,https://example.com/product/490.jpg,05-03-2026 14:37,10,Sauces & Spreads
+491,Banana 500g,267,47,https://example.com/product/491.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+492,Coffee 250g,596,114,https://example.com/product/492.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+493,Muffin 100g,220,9,https://example.com/product/493.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+494,Milk 1kg,552,111,https://example.com/product/494.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+495,Baby Wipes 500g,178,80,https://example.com/product/495.jpg,05-03-2026 14:37,11,Baby Care
+496,Cupcake 200g,312,156,https://example.com/product/496.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+497,Turmeric Powder 1kg,440,1,https://example.com/product/497.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+498,Banana 100g,225,14,https://example.com/product/498.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+499,Turmeric Powder 200g,215,101,https://example.com/product/499.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+500,Cornflakes 250g,49,144,https://example.com/product/500.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+501,Cold Coffee 1L,457,91,https://example.com/product/501.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+502,Cake Slice 250g,548,187,https://example.com/product/502.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+503,Lemon Soda 500g,505,182,https://example.com/product/503.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+504,Muffin 500g,296,93,https://example.com/product/504.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+505,Dog Food 200g,90,98,https://example.com/product/505.jpg,05-03-2026 14:37,12,Pet Care
+506,Cheese 200g,271,44,https://example.com/product/506.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+507,Baby Soap 1kg,251,9,https://example.com/product/507.jpg,05-03-2026 14:37,11,Baby Care
+508,Coffee 100g,343,133,https://example.com/product/508.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+509,Cat Litter 200g,98,77,https://example.com/product/509.jpg,05-03-2026 14:37,12,Pet Care
+510,Carrot 1L,347,166,https://example.com/product/510.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+511,Banana 250g,150,142,https://example.com/product/511.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+512,Marie Biscuit 1L,234,137,https://example.com/product/512.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+513,Tomato 1L,314,9,https://example.com/product/513.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+514,Paneer 200g,282,107,https://example.com/product/514.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+515,Salted Peanuts 1L,334,196,https://example.com/product/515.jpg,05-03-2026 14:37,4,Snacks & Munchies
+516,Cheese 100g,129,68,https://example.com/product/516.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+517,Baby Shampoo 200g,355,77,https://example.com/product/517.jpg,05-03-2026 14:37,11,Baby Care
+518,Peanut Butter 500g,154,14,https://example.com/product/518.jpg,05-03-2026 14:37,10,Sauces & Spreads
+519,Poha 250g,595,189,https://example.com/product/519.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+520,Energy Drink 200g,419,165,https://example.com/product/520.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+521,Turmeric Powder 250g,170,83,https://example.com/product/521.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+522,Paneer 100g,545,192,https://example.com/product/522.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+523,Black Tea 1L,171,59,https://example.com/product/523.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+524,Cake Slice 1L,410,164,https://example.com/product/524.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+525,Cheese 500g,560,129,https://example.com/product/525.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+526,Green Tea 250g,206,168,https://example.com/product/526.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+527,Upma Mix 250g,464,110,https://example.com/product/527.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+528,Cooking Oil 500g,100,123,https://example.com/product/528.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+529,Banana 1kg,480,58,https://example.com/product/529.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+530,Banana 1L,184,71,https://example.com/product/530.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+531,Popcorn 1kg,478,123,https://example.com/product/531.jpg,05-03-2026 14:37,4,Snacks & Munchies
+532,Onion 1L,224,142,https://example.com/product/532.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+533,Cake Slice 100g,212,33,https://example.com/product/533.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+534,Cat Food 1L,395,174,https://example.com/product/534.jpg,05-03-2026 14:37,12,Pet Care
+535,Chana Dal 1kg,261,123,https://example.com/product/535.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+536,Baby Powder 250g,510,89,https://example.com/product/536.jpg,05-03-2026 14:37,11,Baby Care
+537,Tomato 250g,283,14,https://example.com/product/537.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+538,Bhujia 250g,469,53,https://example.com/product/538.jpg,05-03-2026 14:37,4,Snacks & Munchies
+539,Orange Juice 200g,556,165,https://example.com/product/539.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+540,Cooking Oil 1L,550,77,https://example.com/product/540.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+541,Salt 100g,481,152,https://example.com/product/541.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+542,Oats 100g,165,97,https://example.com/product/542.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+543,Mayonnaise 250g,413,38,https://example.com/product/543.jpg,05-03-2026 14:37,10,Sauces & Spreads
+544,Mango Juice 1L,184,27,https://example.com/product/544.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+545,Banana 1kg,98,13,https://example.com/product/545.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+546,Energy Drink 100g,188,149,https://example.com/product/546.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+547,Potato 1kg,165,2,https://example.com/product/547.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+548,Salted Peanuts 1L,566,93,https://example.com/product/548.jpg,05-03-2026 14:37,4,Snacks & Munchies
+549,Oats 1kg,206,40,https://example.com/product/549.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+550,Chocolate Biscuit 200g,423,113,https://example.com/product/550.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+551,Apple 1L,437,130,https://example.com/product/551.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+552,Mango 500g,501,159,https://example.com/product/552.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+553,Cooking Oil 200g,185,34,https://example.com/product/553.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+554,Cat Food 1kg,119,167,https://example.com/product/554.jpg,05-03-2026 14:37,12,Pet Care
+555,Moong Dal 200g,33,163,https://example.com/product/555.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+556,Cake Slice 100g,571,149,https://example.com/product/556.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+557,Chana Dal 1kg,93,71,https://example.com/product/557.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+558,Banana 100g,252,138,https://example.com/product/558.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+559,Curd 250g,504,137,https://example.com/product/559.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+560,Milk 500g,105,196,https://example.com/product/560.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+561,Garam Masala 1L,111,77,https://example.com/product/561.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+562,Nachos 200g,563,85,https://example.com/product/562.jpg,05-03-2026 14:37,4,Snacks & Munchies
+563,Eggs 200g,297,182,https://example.com/product/563.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+564,Salt 500g,480,36,https://example.com/product/564.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+565,Cornflakes 500g,79,143,https://example.com/product/565.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+566,Chilli Sauce 1L,26,99,https://example.com/product/566.jpg,05-03-2026 14:37,10,Sauces & Spreads
+567,Chocolate Spread 200g,127,196,https://example.com/product/567.jpg,05-03-2026 14:37,10,Sauces & Spreads
+568,Wheat Flour 1kg,251,91,https://example.com/product/568.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+569,Dog Biscuits 250g,492,173,https://example.com/product/569.jpg,05-03-2026 14:37,12,Pet Care
+570,Baby Powder 100g,341,189,https://example.com/product/570.jpg,05-03-2026 14:37,11,Baby Care
+571,Paneer 200g,574,198,https://example.com/product/571.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+572,Baby Soap 500g,131,122,https://example.com/product/572.jpg,05-03-2026 14:37,11,Baby Care
+573,Nachos 100g,288,160,https://example.com/product/573.jpg,05-03-2026 14:37,4,Snacks & Munchies
+574,Black Tea 500g,162,113,https://example.com/product/574.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+575,Chana Dal 1L,516,107,https://example.com/product/575.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+576,Tomato Ketchup 250g,341,149,https://example.com/product/576.jpg,05-03-2026 14:37,10,Sauces & Spreads
+577,Cooking Oil 1L,73,45,https://example.com/product/577.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+578,Dog Biscuits 250g,477,125,https://example.com/product/578.jpg,05-03-2026 14:37,12,Pet Care
+579,Brown Bread 100g,406,60,https://example.com/product/579.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+580,Instant Noodles 200g,332,182,https://example.com/product/580.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+581,Potato Chips 250g,55,11,https://example.com/product/581.jpg,05-03-2026 14:37,4,Snacks & Munchies
+582,Marie Biscuit 250g,353,68,https://example.com/product/582.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+583,Baby Soap 500g,599,78,https://example.com/product/583.jpg,05-03-2026 14:37,11,Baby Care
+584,Chocolate Spread 500g,402,102,https://example.com/product/584.jpg,05-03-2026 14:37,10,Sauces & Spreads
+585,Cat Food 250g,551,70,https://example.com/product/585.jpg,05-03-2026 14:37,12,Pet Care
+586,Baby Powder 1L,33,27,https://example.com/product/586.jpg,05-03-2026 14:37,11,Baby Care
+587,Salt 250g,211,9,https://example.com/product/587.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+588,Tomato 100g,541,92,https://example.com/product/588.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+589,Lemon Soda 200g,79,10,https://example.com/product/589.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+590,Bhujia 1kg,196,46,https://example.com/product/590.jpg,05-03-2026 14:37,4,Snacks & Munchies
+591,Lemon Soda 200g,419,11,https://example.com/product/591.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+592,Dog Biscuits 250g,82,70,https://example.com/product/592.jpg,05-03-2026 14:37,12,Pet Care
+593,Bhujia 100g,238,189,https://example.com/product/593.jpg,05-03-2026 14:37,4,Snacks & Munchies
+594,Dog Food 1kg,253,50,https://example.com/product/594.jpg,05-03-2026 14:37,12,Pet Care
+595,Chocolate Spread 1kg,411,49,https://example.com/product/595.jpg,05-03-2026 14:37,10,Sauces & Spreads
+596,Mango Juice 500g,96,56,https://example.com/product/596.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+597,Cold Coffee 200g,144,98,https://example.com/product/597.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+598,Poha 500g,134,195,https://example.com/product/598.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+599,Cupcake 100g,80,65,https://example.com/product/599.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+600,Baby Lotion 1L,87,145,https://example.com/product/600.jpg,05-03-2026 14:37,11,Baby Care
+601,Nachos 500g,361,9,https://example.com/product/601.jpg,05-03-2026 14:37,4,Snacks & Munchies
+602,Baby Wipes 1kg,62,23,https://example.com/product/602.jpg,05-03-2026 14:37,11,Baby Care
+603,Mayonnaise 200g,593,61,https://example.com/product/603.jpg,05-03-2026 14:37,10,Sauces & Spreads
+604,Marie Biscuit 200g,591,32,https://example.com/product/604.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+605,Cooking Oil 100g,238,82,https://example.com/product/605.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+606,Coffee 200g,225,162,https://example.com/product/606.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+607,Coffee 1kg,156,172,https://example.com/product/607.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+608,Salted Peanuts 250g,340,159,https://example.com/product/608.jpg,05-03-2026 14:37,4,Snacks & Munchies
+609,Green Tea 1kg,212,148,https://example.com/product/609.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+610,Peanut Butter 200g,92,93,https://example.com/product/610.jpg,05-03-2026 14:37,10,Sauces & Spreads
+611,Cupcake 500g,216,39,https://example.com/product/611.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+612,Cold Coffee 200g,367,70,https://example.com/product/612.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+613,Marie Biscuit 1L,218,105,https://example.com/product/613.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+614,Cold Coffee 200g,530,195,https://example.com/product/614.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+615,Muffin 1L,578,60,https://example.com/product/615.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+616,Baby Soap 100g,577,62,https://example.com/product/616.jpg,05-03-2026 14:37,11,Baby Care
+617,Tomato Ketchup 200g,437,64,https://example.com/product/617.jpg,05-03-2026 14:37,10,Sauces & Spreads
+618,Oats 1kg,174,87,https://example.com/product/618.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+619,Moong Dal 100g,323,21,https://example.com/product/619.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+620,Wheat Flour 1L,67,133,https://example.com/product/620.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+621,Cat Litter 200g,421,135,https://example.com/product/621.jpg,05-03-2026 14:37,12,Pet Care
+622,Cooking Oil 1kg,242,153,https://example.com/product/622.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+623,Mango Juice 500g,268,199,https://example.com/product/623.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+624,Dog Biscuits 1L,304,146,https://example.com/product/624.jpg,05-03-2026 14:37,12,Pet Care
+625,Basmati Rice 500g,358,45,https://example.com/product/625.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+626,Toor Dal 500g,320,77,https://example.com/product/626.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+627,Coffee 1kg,267,99,https://example.com/product/627.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+628,Mayonnaise 100g,437,28,https://example.com/product/628.jpg,05-03-2026 14:37,10,Sauces & Spreads
+629,Tomato Ketchup 500g,405,129,https://example.com/product/629.jpg,05-03-2026 14:37,10,Sauces & Spreads
+630,Muffin 200g,269,50,https://example.com/product/630.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+631,Green Tea 200g,244,90,https://example.com/product/631.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+632,Black Tea 1L,559,86,https://example.com/product/632.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+633,Curd 100g,277,157,https://example.com/product/633.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+634,Baby Lotion 100g,45,185,https://example.com/product/634.jpg,05-03-2026 14:37,11,Baby Care
+635,Upma Mix 500g,59,140,https://example.com/product/635.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+636,Dog Biscuits 1kg,46,71,https://example.com/product/636.jpg,05-03-2026 14:37,12,Pet Care
+637,Black Tea 500g,358,111,https://example.com/product/637.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+638,Baby Shampoo 200g,133,103,https://example.com/product/638.jpg,05-03-2026 14:37,11,Baby Care
+639,Tomato 500g,496,141,https://example.com/product/639.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+640,Mango 100g,452,49,https://example.com/product/640.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+641,Poha 250g,148,43,https://example.com/product/641.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+642,Chilli Sauce 500g,158,163,https://example.com/product/642.jpg,05-03-2026 14:37,10,Sauces & Spreads
+643,Onion 100g,422,99,https://example.com/product/643.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+644,Peanut Butter 200g,527,169,https://example.com/product/644.jpg,05-03-2026 14:37,10,Sauces & Spreads
+645,Lemon Soda 250g,441,52,https://example.com/product/645.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+646,Cornflakes 200g,571,67,https://example.com/product/646.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+647,Green Tea 500g,217,3,https://example.com/product/647.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+648,Muffin 500g,566,7,https://example.com/product/648.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+649,Apple 500g,495,65,https://example.com/product/649.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+650,Nachos 100g,292,162,https://example.com/product/650.jpg,05-03-2026 14:37,4,Snacks & Munchies
+651,Energy Drink 100g,203,138,https://example.com/product/651.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+652,Chana Dal 250g,455,143,https://example.com/product/652.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+653,Brown Bread 1kg,89,154,https://example.com/product/653.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+654,Mango Juice 500g,317,98,https://example.com/product/654.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+655,Cupcake 250g,466,86,https://example.com/product/655.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+656,Potato 100g,463,77,https://example.com/product/656.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+657,Banana 1kg,187,20,https://example.com/product/657.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+658,Baby Shampoo 500g,595,97,https://example.com/product/658.jpg,05-03-2026 14:37,11,Baby Care
+659,Tomato Ketchup 250g,360,144,https://example.com/product/659.jpg,05-03-2026 14:37,10,Sauces & Spreads
+660,Upma Mix 100g,144,101,https://example.com/product/660.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+661,Chilli Sauce 1kg,358,169,https://example.com/product/661.jpg,05-03-2026 14:37,10,Sauces & Spreads
+662,Cat Food 1L,455,87,https://example.com/product/662.jpg,05-03-2026 14:37,12,Pet Care
+663,Cake Slice 1kg,472,105,https://example.com/product/663.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+664,Instant Noodles 250g,96,65,https://example.com/product/664.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+665,Baby Wipes 250g,51,0,https://example.com/product/665.jpg,05-03-2026 14:37,11,Baby Care
+666,Cupcake 100g,508,19,https://example.com/product/666.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+667,Milk Drink 100g,25,133,https://example.com/product/667.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+668,Cola 100g,54,196,https://example.com/product/668.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+669,Green Tea 250g,427,153,https://example.com/product/669.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+670,Baby Wipes 500g,428,30,https://example.com/product/670.jpg,05-03-2026 14:37,11,Baby Care
+671,Brown Bread 200g,227,188,https://example.com/product/671.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+672,Toor Dal 500g,140,181,https://example.com/product/672.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+673,Cat Litter 250g,308,145,https://example.com/product/673.jpg,05-03-2026 14:37,12,Pet Care
+674,Oats 500g,352,171,https://example.com/product/674.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+675,Mango Juice 1L,448,99,https://example.com/product/675.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+676,Cat Litter 1kg,573,39,https://example.com/product/676.jpg,05-03-2026 14:37,12,Pet Care
+677,Eggs 250g,545,57,https://example.com/product/677.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+678,Orange Juice 500g,311,59,https://example.com/product/678.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+679,Baby Wipes 100g,190,161,https://example.com/product/679.jpg,05-03-2026 14:37,11,Baby Care
+680,Bhujia 1kg,108,25,https://example.com/product/680.jpg,05-03-2026 14:37,4,Snacks & Munchies
+681,Potato Chips 100g,514,126,https://example.com/product/681.jpg,05-03-2026 14:37,4,Snacks & Munchies
+682,Black Tea 100g,527,60,https://example.com/product/682.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+683,Baby Shampoo 200g,267,15,https://example.com/product/683.jpg,05-03-2026 14:37,11,Baby Care
+684,Moong Dal 1L,534,178,https://example.com/product/684.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+685,Baby Lotion 1L,228,64,https://example.com/product/685.jpg,05-03-2026 14:37,11,Baby Care
+686,Milk Drink 1L,439,71,https://example.com/product/686.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+687,Cornflakes 250g,149,21,https://example.com/product/687.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+688,Onion 100g,183,157,https://example.com/product/688.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+689,Basmati Rice 100g,171,141,https://example.com/product/689.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+690,Muffin 250g,464,178,https://example.com/product/690.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+691,Tomato Ketchup 250g,128,110,https://example.com/product/691.jpg,05-03-2026 14:37,10,Sauces & Spreads
+692,Cola 200g,144,56,https://example.com/product/692.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+693,Cat Food 200g,298,19,https://example.com/product/693.jpg,05-03-2026 14:37,12,Pet Care
+694,Green Tea 1L,342,90,https://example.com/product/694.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+695,Poha 1L,292,0,https://example.com/product/695.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+696,Dog Biscuits 200g,194,37,https://example.com/product/696.jpg,05-03-2026 14:37,12,Pet Care
+697,Bhujia 200g,323,172,https://example.com/product/697.jpg,05-03-2026 14:37,4,Snacks & Munchies
+698,Cheese 1kg,227,93,https://example.com/product/698.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+699,Paneer 200g,56,26,https://example.com/product/699.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+700,Orange Juice 250g,33,143,https://example.com/product/700.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+701,Bhujia 250g,353,26,https://example.com/product/701.jpg,05-03-2026 14:37,4,Snacks & Munchies
+702,Potato Chips 1L,48,61,https://example.com/product/702.jpg,05-03-2026 14:37,4,Snacks & Munchies
+703,Toor Dal 250g,285,142,https://example.com/product/703.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+704,Mango 500g,214,125,https://example.com/product/704.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+705,Eggs 100g,458,137,https://example.com/product/705.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+706,Potato 200g,112,47,https://example.com/product/706.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+707,Baby Powder 1L,274,8,https://example.com/product/707.jpg,05-03-2026 14:37,11,Baby Care
+708,Chocolate Spread 100g,310,103,https://example.com/product/708.jpg,05-03-2026 14:37,10,Sauces & Spreads
+709,Energy Drink 500g,116,43,https://example.com/product/709.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+710,Cat Food 500g,20,3,https://example.com/product/710.jpg,05-03-2026 14:37,12,Pet Care
+711,Moong Dal 1L,384,98,https://example.com/product/711.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+712,Baby Powder 1kg,552,163,https://example.com/product/712.jpg,05-03-2026 14:37,11,Baby Care
+713,Chocolate Biscuit 250g,215,121,https://example.com/product/713.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+714,Potato Chips 1L,33,155,https://example.com/product/714.jpg,05-03-2026 14:37,4,Snacks & Munchies
+715,Green Tea 1L,69,139,https://example.com/product/715.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+716,Chocolate Biscuit 1L,485,24,https://example.com/product/716.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+717,Eggs 100g,170,171,https://example.com/product/717.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+718,Nachos 500g,379,39,https://example.com/product/718.jpg,05-03-2026 14:37,4,Snacks & Munchies
+719,Brown Bread 1kg,320,168,https://example.com/product/719.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+720,Baby Shampoo 250g,190,22,https://example.com/product/720.jpg,05-03-2026 14:37,11,Baby Care
+721,Black Tea 200g,454,161,https://example.com/product/721.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+722,Garam Masala 1kg,344,158,https://example.com/product/722.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+723,Apple 250g,278,114,https://example.com/product/723.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+724,Chana Dal 1kg,219,90,https://example.com/product/724.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+725,Milk Drink 1L,20,112,https://example.com/product/725.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+726,Baby Shampoo 1kg,474,120,https://example.com/product/726.jpg,05-03-2026 14:37,11,Baby Care
+727,Baby Shampoo 500g,263,7,https://example.com/product/727.jpg,05-03-2026 14:37,11,Baby Care
+728,Bhujia 1kg,572,95,https://example.com/product/728.jpg,05-03-2026 14:37,4,Snacks & Munchies
+729,Energy Drink 250g,553,148,https://example.com/product/729.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+730,Moong Dal 500g,29,24,https://example.com/product/730.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+731,Coffee 200g,281,51,https://example.com/product/731.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+732,Brown Bread 1L,223,0,https://example.com/product/732.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+733,Dog Biscuits 1kg,427,29,https://example.com/product/733.jpg,05-03-2026 14:37,12,Pet Care
+734,Poha 200g,489,32,https://example.com/product/734.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+735,Cupcake 250g,20,85,https://example.com/product/735.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+736,Chocolate Spread 1kg,482,122,https://example.com/product/736.jpg,05-03-2026 14:37,10,Sauces & Spreads
+737,Paneer 100g,391,193,https://example.com/product/737.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+738,Potato Chips 1L,196,76,https://example.com/product/738.jpg,05-03-2026 14:37,4,Snacks & Munchies
+739,Tomato Ketchup 250g,287,106,https://example.com/product/739.jpg,05-03-2026 14:37,10,Sauces & Spreads
+740,Baby Wipes 500g,88,107,https://example.com/product/740.jpg,05-03-2026 14:37,11,Baby Care
+741,Poha 200g,36,194,https://example.com/product/741.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+742,Energy Drink 200g,364,106,https://example.com/product/742.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+743,Cake Slice 1L,65,190,https://example.com/product/743.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+744,Upma Mix 250g,320,105,https://example.com/product/744.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+745,Cat Litter 250g,200,113,https://example.com/product/745.jpg,05-03-2026 14:37,12,Pet Care
+746,Bhujia 1L,241,197,https://example.com/product/746.jpg,05-03-2026 14:37,4,Snacks & Munchies
+747,Salt 100g,576,30,https://example.com/product/747.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+748,Popcorn 1kg,119,173,https://example.com/product/748.jpg,05-03-2026 14:37,4,Snacks & Munchies
+749,Peanut Butter 1kg,212,157,https://example.com/product/749.jpg,05-03-2026 14:37,10,Sauces & Spreads
+750,Popcorn 1L,347,51,https://example.com/product/750.jpg,05-03-2026 14:37,4,Snacks & Munchies
+751,Mango Juice 100g,59,70,https://example.com/product/751.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+752,Baby Soap 100g,142,76,https://example.com/product/752.jpg,05-03-2026 14:37,11,Baby Care
+753,Baby Soap 100g,480,187,https://example.com/product/753.jpg,05-03-2026 14:37,11,Baby Care
+754,Onion 1L,178,85,https://example.com/product/754.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+755,Curd 250g,310,85,https://example.com/product/755.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+756,Milk Drink 200g,543,93,https://example.com/product/756.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+757,Turmeric Powder 1L,79,152,https://example.com/product/757.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+758,Baby Powder 250g,107,11,https://example.com/product/758.jpg,05-03-2026 14:37,11,Baby Care
+759,Red Chilli Powder 500g,425,123,https://example.com/product/759.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+760,Cake Slice 100g,436,144,https://example.com/product/760.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+761,Baby Soap 1L,131,81,https://example.com/product/761.jpg,05-03-2026 14:37,11,Baby Care
+762,Instant Noodles 250g,238,36,https://example.com/product/762.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+763,Peanut Butter 1L,299,73,https://example.com/product/763.jpg,05-03-2026 14:37,10,Sauces & Spreads
+764,Marie Biscuit 500g,162,179,https://example.com/product/764.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+765,Milk Drink 500g,33,83,https://example.com/product/765.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+766,Red Chilli Powder 1L,451,58,https://example.com/product/766.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+767,Dog Food 100g,400,96,https://example.com/product/767.jpg,05-03-2026 14:37,12,Pet Care
+768,Cola 1kg,421,22,https://example.com/product/768.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+769,Bhujia 1kg,161,186,https://example.com/product/769.jpg,05-03-2026 14:37,4,Snacks & Munchies
+770,Dog Biscuits 1L,96,136,https://example.com/product/770.jpg,05-03-2026 14:37,12,Pet Care
+771,Cheese 1kg,467,126,https://example.com/product/771.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+772,Cornflakes 250g,382,200,https://example.com/product/772.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+773,Wheat Flour 1L,70,97,https://example.com/product/773.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+774,Milk Drink 1L,209,49,https://example.com/product/774.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+775,Marie Biscuit 500g,412,143,https://example.com/product/775.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+776,Coffee 250g,566,2,https://example.com/product/776.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+777,Poha 1kg,566,61,https://example.com/product/777.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+778,Milk 100g,192,59,https://example.com/product/778.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+779,Pet Shampoo 1L,405,54,https://example.com/product/779.jpg,05-03-2026 14:37,12,Pet Care
+780,Tomato Ketchup 1L,42,89,https://example.com/product/780.jpg,05-03-2026 14:37,10,Sauces & Spreads
+781,Potato 200g,563,140,https://example.com/product/781.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+782,Garam Masala 1kg,310,60,https://example.com/product/782.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+783,Oats 1L,177,81,https://example.com/product/783.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+784,Baby Powder 200g,289,4,https://example.com/product/784.jpg,05-03-2026 14:37,11,Baby Care
+785,Cat Litter 500g,526,147,https://example.com/product/785.jpg,05-03-2026 14:37,12,Pet Care
+786,Apple 1L,134,55,https://example.com/product/786.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+787,Wheat Flour 500g,85,12,https://example.com/product/787.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+788,Bhujia 200g,519,92,https://example.com/product/788.jpg,05-03-2026 14:37,4,Snacks & Munchies
+789,Mango 100g,467,200,https://example.com/product/789.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+790,Tomato Ketchup 500g,581,139,https://example.com/product/790.jpg,05-03-2026 14:37,10,Sauces & Spreads
+791,Red Chilli Powder 1L,335,8,https://example.com/product/791.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+792,Toor Dal 500g,525,58,https://example.com/product/792.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+793,Green Tea 1L,412,73,https://example.com/product/793.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+794,Cake Slice 1L,504,122,https://example.com/product/794.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+795,Tomato Ketchup 100g,563,193,https://example.com/product/795.jpg,05-03-2026 14:37,10,Sauces & Spreads
+796,Black Tea 200g,363,43,https://example.com/product/796.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+797,Potato Chips 500g,460,198,https://example.com/product/797.jpg,05-03-2026 14:37,4,Snacks & Munchies
+798,Mango 200g,46,96,https://example.com/product/798.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+799,Baby Powder 200g,405,46,https://example.com/product/799.jpg,05-03-2026 14:37,11,Baby Care
+800,Chana Dal 1L,276,29,https://example.com/product/800.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+801,Peanut Butter 1L,180,108,https://example.com/product/801.jpg,05-03-2026 14:37,10,Sauces & Spreads
+802,Pet Shampoo 250g,582,150,https://example.com/product/802.jpg,05-03-2026 14:37,12,Pet Care
+803,Baby Soap 1L,123,95,https://example.com/product/803.jpg,05-03-2026 14:37,11,Baby Care
+804,Tomato Ketchup 1L,411,200,https://example.com/product/804.jpg,05-03-2026 14:37,10,Sauces & Spreads
+805,Baby Soap 250g,469,101,https://example.com/product/805.jpg,05-03-2026 14:37,11,Baby Care
+806,Tomato Ketchup 200g,568,47,https://example.com/product/806.jpg,05-03-2026 14:37,10,Sauces & Spreads
+807,Chocolate Spread 500g,96,84,https://example.com/product/807.jpg,05-03-2026 14:37,10,Sauces & Spreads
+808,Dog Biscuits 200g,271,180,https://example.com/product/808.jpg,05-03-2026 14:37,12,Pet Care
+809,Cat Food 500g,193,180,https://example.com/product/809.jpg,05-03-2026 14:37,12,Pet Care
+810,Green Tea 200g,518,84,https://example.com/product/810.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+811,Cat Litter 200g,97,175,https://example.com/product/811.jpg,05-03-2026 14:37,12,Pet Care
+812,Apple 1kg,477,42,https://example.com/product/812.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+813,Curd 1kg,336,87,https://example.com/product/813.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+814,Cake Slice 500g,165,99,https://example.com/product/814.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+815,Mango 1kg,45,148,https://example.com/product/815.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+816,Turmeric Powder 100g,276,179,https://example.com/product/816.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+817,Mango Juice 250g,192,86,https://example.com/product/817.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+818,Dog Food 250g,146,105,https://example.com/product/818.jpg,05-03-2026 14:37,12,Pet Care
+819,Chilli Sauce 1L,357,171,https://example.com/product/819.jpg,05-03-2026 14:37,10,Sauces & Spreads
+820,Popcorn 200g,200,57,https://example.com/product/820.jpg,05-03-2026 14:37,4,Snacks & Munchies
+821,Baby Soap 100g,221,123,https://example.com/product/821.jpg,05-03-2026 14:37,11,Baby Care
+822,Butter 1L,562,124,https://example.com/product/822.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+823,Dog Food 100g,535,38,https://example.com/product/823.jpg,05-03-2026 14:37,12,Pet Care
+824,Potato Chips 250g,347,196,https://example.com/product/824.jpg,05-03-2026 14:37,4,Snacks & Munchies
+825,Salted Peanuts 500g,163,51,https://example.com/product/825.jpg,05-03-2026 14:37,4,Snacks & Munchies
+826,Chana Dal 1kg,413,74,https://example.com/product/826.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+827,Instant Noodles 250g,296,131,https://example.com/product/827.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+828,Bhujia 100g,298,114,https://example.com/product/828.jpg,05-03-2026 14:37,4,Snacks & Munchies
+829,Baby Shampoo 1kg,129,196,https://example.com/product/829.jpg,05-03-2026 14:37,11,Baby Care
+830,Coffee 100g,399,48,https://example.com/product/830.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+831,Mayonnaise 100g,510,31,https://example.com/product/831.jpg,05-03-2026 14:37,10,Sauces & Spreads
+832,Baby Lotion 200g,44,14,https://example.com/product/832.jpg,05-03-2026 14:37,11,Baby Care
+833,Muffin 100g,313,142,https://example.com/product/833.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+834,Oats 500g,533,133,https://example.com/product/834.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+835,Potato Chips 250g,155,49,https://example.com/product/835.jpg,05-03-2026 14:37,4,Snacks & Munchies
+836,Peanut Butter 500g,319,190,https://example.com/product/836.jpg,05-03-2026 14:37,10,Sauces & Spreads
+837,Garam Masala 1kg,146,197,https://example.com/product/837.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+838,Dog Food 1L,498,48,https://example.com/product/838.jpg,05-03-2026 14:37,12,Pet Care
+839,Dog Biscuits 1L,132,151,https://example.com/product/839.jpg,05-03-2026 14:37,12,Pet Care
+840,Potato Chips 250g,124,103,https://example.com/product/840.jpg,05-03-2026 14:37,4,Snacks & Munchies
+841,Baby Soap 500g,157,67,https://example.com/product/841.jpg,05-03-2026 14:37,11,Baby Care
+842,Nachos 1L,126,16,https://example.com/product/842.jpg,05-03-2026 14:37,4,Snacks & Munchies
+843,Milk 500g,571,56,https://example.com/product/843.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+844,Cat Litter 1kg,308,61,https://example.com/product/844.jpg,05-03-2026 14:37,12,Pet Care
+845,Oats 250g,278,28,https://example.com/product/845.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+846,Garam Masala 500g,498,192,https://example.com/product/846.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+847,Instant Noodles 1kg,227,178,https://example.com/product/847.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+848,Dog Food 200g,559,62,https://example.com/product/848.jpg,05-03-2026 14:37,12,Pet Care
+849,Potato 1L,453,3,https://example.com/product/849.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+850,Bhujia 200g,217,130,https://example.com/product/850.jpg,05-03-2026 14:37,4,Snacks & Munchies
+851,Garam Masala 200g,51,35,https://example.com/product/851.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+852,Lemon Soda 1L,309,174,https://example.com/product/852.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+853,Chilli Sauce 200g,382,128,https://example.com/product/853.jpg,05-03-2026 14:37,10,Sauces & Spreads
+854,Milk 1kg,398,87,https://example.com/product/854.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+855,Garam Masala 250g,552,142,https://example.com/product/855.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+856,Chocolate Biscuit 1kg,236,59,https://example.com/product/856.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+857,Potato Chips 100g,570,15,https://example.com/product/857.jpg,05-03-2026 14:37,4,Snacks & Munchies
+858,Paneer 100g,29,27,https://example.com/product/858.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+859,Dog Biscuits 1L,427,79,https://example.com/product/859.jpg,05-03-2026 14:37,12,Pet Care
+860,Moong Dal 500g,484,124,https://example.com/product/860.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+861,Cheese 100g,461,37,https://example.com/product/861.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+862,Cheese 1kg,180,58,https://example.com/product/862.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+863,Banana 250g,286,144,https://example.com/product/863.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+864,Oats 500g,425,130,https://example.com/product/864.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+865,Chocolate Spread 100g,63,65,https://example.com/product/865.jpg,05-03-2026 14:37,10,Sauces & Spreads
+866,Salted Peanuts 500g,260,4,https://example.com/product/866.jpg,05-03-2026 14:37,4,Snacks & Munchies
+867,Tomato Ketchup 1kg,114,152,https://example.com/product/867.jpg,05-03-2026 14:37,10,Sauces & Spreads
+868,Lemon Soda 1L,330,126,https://example.com/product/868.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+869,Potato 200g,130,90,https://example.com/product/869.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+870,Cat Litter 1kg,209,105,https://example.com/product/870.jpg,05-03-2026 14:37,12,Pet Care
+871,Black Tea 500g,412,45,https://example.com/product/871.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+872,Pet Shampoo 1kg,498,117,https://example.com/product/872.jpg,05-03-2026 14:37,12,Pet Care
+873,Banana 1kg,284,134,https://example.com/product/873.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+874,Marie Biscuit 500g,378,165,https://example.com/product/874.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+875,Coffee 200g,326,74,https://example.com/product/875.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+876,Peanut Butter 100g,49,68,https://example.com/product/876.jpg,05-03-2026 14:37,10,Sauces & Spreads
+877,Potato Chips 250g,315,104,https://example.com/product/877.jpg,05-03-2026 14:37,4,Snacks & Munchies
+878,Chocolate Biscuit 1kg,520,130,https://example.com/product/878.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+879,Salt 100g,358,98,https://example.com/product/879.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+880,Lemon Soda 1kg,434,125,https://example.com/product/880.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+881,Basmati Rice 100g,40,58,https://example.com/product/881.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+882,Cat Litter 1kg,481,126,https://example.com/product/882.jpg,05-03-2026 14:37,12,Pet Care
+883,Bhujia 500g,174,119,https://example.com/product/883.jpg,05-03-2026 14:37,4,Snacks & Munchies
+884,Cold Coffee 200g,183,194,https://example.com/product/884.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+885,Dog Food 100g,61,95,https://example.com/product/885.jpg,05-03-2026 14:37,12,Pet Care
+886,Coffee 1kg,53,81,https://example.com/product/886.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+887,Cola 200g,91,86,https://example.com/product/887.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+888,Chocolate Biscuit 1kg,490,34,https://example.com/product/888.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+889,Coffee 200g,145,22,https://example.com/product/889.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+890,Dog Food 200g,382,138,https://example.com/product/890.jpg,05-03-2026 14:37,12,Pet Care
+891,Baby Soap 250g,42,24,https://example.com/product/891.jpg,05-03-2026 14:37,11,Baby Care
+892,Salt 200g,179,61,https://example.com/product/892.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+893,Turmeric Powder 200g,137,37,https://example.com/product/893.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+894,Oats 1kg,90,80,https://example.com/product/894.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+895,Tomato Ketchup 500g,230,31,https://example.com/product/895.jpg,05-03-2026 14:37,10,Sauces & Spreads
+896,Turmeric Powder 100g,39,4,https://example.com/product/896.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+897,Toor Dal 250g,509,171,https://example.com/product/897.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+898,Potato Chips 1L,275,99,https://example.com/product/898.jpg,05-03-2026 14:37,4,Snacks & Munchies
+899,Apple 1kg,48,63,https://example.com/product/899.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+900,Eggs 200g,537,40,https://example.com/product/900.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+901,Energy Drink 200g,305,80,https://example.com/product/901.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+902,Chana Dal 250g,340,144,https://example.com/product/902.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+903,Butter 1kg,327,62,https://example.com/product/903.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+904,Cola 1L,365,15,https://example.com/product/904.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+905,Cold Coffee 500g,401,60,https://example.com/product/905.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+906,Cold Coffee 1L,467,146,https://example.com/product/906.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+907,Bhujia 1kg,151,48,https://example.com/product/907.jpg,05-03-2026 14:37,4,Snacks & Munchies
+908,Carrot 1L,387,173,https://example.com/product/908.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+909,Cold Coffee 1L,499,140,https://example.com/product/909.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+910,Dog Food 500g,456,38,https://example.com/product/910.jpg,05-03-2026 14:37,12,Pet Care
+911,Baby Shampoo 200g,524,13,https://example.com/product/911.jpg,05-03-2026 14:37,11,Baby Care
+912,Baby Wipes 1kg,157,192,https://example.com/product/912.jpg,05-03-2026 14:37,11,Baby Care
+913,Milk 500g,239,144,https://example.com/product/913.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+914,Instant Noodles 250g,457,93,https://example.com/product/914.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+915,Baby Wipes 1L,532,174,https://example.com/product/915.jpg,05-03-2026 14:37,11,Baby Care
+916,Basmati Rice 200g,102,57,https://example.com/product/916.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+917,Peanut Butter 100g,544,96,https://example.com/product/917.jpg,05-03-2026 14:37,10,Sauces & Spreads
+918,Cupcake 200g,378,89,https://example.com/product/918.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+919,Garam Masala 500g,249,174,https://example.com/product/919.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+920,Upma Mix 500g,510,73,https://example.com/product/920.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+921,Baby Wipes 1kg,126,7,https://example.com/product/921.jpg,05-03-2026 14:37,11,Baby Care
+922,Oats 100g,343,6,https://example.com/product/922.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+923,Baby Shampoo 200g,592,153,https://example.com/product/923.jpg,05-03-2026 14:37,11,Baby Care
+924,Mayonnaise 1kg,229,164,https://example.com/product/924.jpg,05-03-2026 14:37,10,Sauces & Spreads
+925,Chocolate Biscuit 1L,316,104,https://example.com/product/925.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+926,Cat Litter 1kg,56,144,https://example.com/product/926.jpg,05-03-2026 14:37,12,Pet Care
+927,Cola 500g,152,170,https://example.com/product/927.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+928,Cooking Oil 200g,441,26,https://example.com/product/928.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+929,Onion 500g,273,193,https://example.com/product/929.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+930,Lemon Soda 1kg,275,194,https://example.com/product/930.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+931,Cheese 500g,106,96,https://example.com/product/931.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+932,Dog Biscuits 1L,577,96,https://example.com/product/932.jpg,05-03-2026 14:37,12,Pet Care
+933,Turmeric Powder 500g,426,182,https://example.com/product/933.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+934,Cake Slice 100g,355,45,https://example.com/product/934.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+935,Coffee 500g,497,107,https://example.com/product/935.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+936,Dog Biscuits 1L,571,124,https://example.com/product/936.jpg,05-03-2026 14:37,12,Pet Care
+937,Milk 200g,192,44,https://example.com/product/937.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+938,Eggs 200g,64,113,https://example.com/product/938.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+939,Butter 200g,453,176,https://example.com/product/939.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+940,Pet Shampoo 500g,83,44,https://example.com/product/940.jpg,05-03-2026 14:37,12,Pet Care
+941,Instant Noodles 1kg,463,194,https://example.com/product/941.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+942,Muffin 100g,402,5,https://example.com/product/942.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+943,Milk Drink 1L,337,150,https://example.com/product/943.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+944,Chilli Sauce 1kg,430,200,https://example.com/product/944.jpg,05-03-2026 14:37,10,Sauces & Spreads
+945,Pet Shampoo 250g,281,56,https://example.com/product/945.jpg,05-03-2026 14:37,12,Pet Care
+946,Poha 200g,545,166,https://example.com/product/946.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+947,Baby Soap 500g,20,148,https://example.com/product/947.jpg,05-03-2026 14:37,11,Baby Care
+948,Mayonnaise 1L,561,44,https://example.com/product/948.jpg,05-03-2026 14:37,10,Sauces & Spreads
+949,Oats 200g,343,130,https://example.com/product/949.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+950,Cake Slice 200g,224,137,https://example.com/product/950.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+951,Coffee 1kg,519,33,https://example.com/product/951.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+952,Peanut Butter 200g,357,197,https://example.com/product/952.jpg,05-03-2026 14:37,10,Sauces & Spreads
+953,Cooking Oil 1kg,331,99,https://example.com/product/953.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+954,Green Tea 250g,112,94,https://example.com/product/954.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+955,Baby Powder 1L,397,49,https://example.com/product/955.jpg,05-03-2026 14:37,11,Baby Care
+956,Marie Biscuit 250g,97,19,https://example.com/product/956.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+957,Milk 250g,60,100,https://example.com/product/957.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+958,Orange Juice 200g,569,171,https://example.com/product/958.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+959,Chilli Sauce 1L,533,46,https://example.com/product/959.jpg,05-03-2026 14:37,10,Sauces & Spreads
+960,Cola 100g,115,151,https://example.com/product/960.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+961,Bhujia 500g,95,5,https://example.com/product/961.jpg,05-03-2026 14:37,4,Snacks & Munchies
+962,Paneer 1L,72,17,https://example.com/product/962.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+963,Banana 250g,468,131,https://example.com/product/963.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+964,Mayonnaise 1kg,569,175,https://example.com/product/964.jpg,05-03-2026 14:37,10,Sauces & Spreads
+965,Lemon Soda 100g,450,67,https://example.com/product/965.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+966,Tomato Ketchup 500g,351,154,https://example.com/product/966.jpg,05-03-2026 14:37,10,Sauces & Spreads
+967,Muffin 1L,253,65,https://example.com/product/967.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+968,Dog Biscuits 500g,21,158,https://example.com/product/968.jpg,05-03-2026 14:37,12,Pet Care
+969,Dog Food 500g,39,184,https://example.com/product/969.jpg,05-03-2026 14:37,12,Pet Care
+970,Mango 1L,296,86,https://example.com/product/970.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+971,Milk 250g,116,95,https://example.com/product/971.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+972,Tomato 500g,413,80,https://example.com/product/972.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+973,Muffin 100g,167,157,https://example.com/product/973.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+974,Paneer 200g,160,133,https://example.com/product/974.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+975,Pet Shampoo 1kg,393,12,https://example.com/product/975.jpg,05-03-2026 14:37,12,Pet Care
+976,Pet Shampoo 200g,399,27,https://example.com/product/976.jpg,05-03-2026 14:37,12,Pet Care
+977,Nachos 250g,584,85,https://example.com/product/977.jpg,05-03-2026 14:37,4,Snacks & Munchies
+978,Chana Dal 250g,289,45,https://example.com/product/978.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+979,Cola 500g,356,82,https://example.com/product/979.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+980,Chana Dal 1kg,363,134,https://example.com/product/980.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+981,Baby Shampoo 500g,370,48,https://example.com/product/981.jpg,05-03-2026 14:37,11,Baby Care
+982,Baby Wipes 1kg,21,168,https://example.com/product/982.jpg,05-03-2026 14:37,11,Baby Care
+983,Potato 1kg,256,28,https://example.com/product/983.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+984,Orange Juice 100g,69,118,https://example.com/product/984.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+985,Poha 1L,558,53,https://example.com/product/985.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+986,Moong Dal 200g,398,50,https://example.com/product/986.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+987,Garam Masala 1kg,29,116,https://example.com/product/987.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+988,Cola 100g,375,39,https://example.com/product/988.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+989,Baby Shampoo 100g,411,95,https://example.com/product/989.jpg,05-03-2026 14:37,11,Baby Care
+990,Cake Slice 1L,577,134,https://example.com/product/990.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+991,Chocolate Spread 1kg,230,104,https://example.com/product/991.jpg,05-03-2026 14:37,10,Sauces & Spreads
+992,Cupcake 1L,49,122,https://example.com/product/992.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+993,Eggs 100g,219,183,https://example.com/product/993.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+994,Poha 1kg,418,116,https://example.com/product/994.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+995,Peanut Butter 500g,534,23,https://example.com/product/995.jpg,05-03-2026 14:37,10,Sauces & Spreads
+996,Turmeric Powder 1L,403,152,https://example.com/product/996.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+997,Cornflakes 500g,532,75,https://example.com/product/997.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+998,Butter 100g,43,191,https://example.com/product/998.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+999,Orange Juice 500g,555,176,https://example.com/product/999.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+1000,Orange Juice 250g,269,110,https://example.com/product/1000.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+1001,Instant Noodles 200g,487,157,https://example.com/product/1001.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+1002,Mayonnaise 500g,243,101,https://example.com/product/1002.jpg,05-03-2026 14:37,10,Sauces & Spreads
+1003,Paneer 100g,529,21,https://example.com/product/1003.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+1004,Instant Noodles 100g,380,42,https://example.com/product/1004.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+1005,Dog Food 1L,428,116,https://example.com/product/1005.jpg,05-03-2026 14:37,12,Pet Care
+1006,Chana Dal 1L,356,95,https://example.com/product/1006.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+1007,Nachos 100g,442,151,https://example.com/product/1007.jpg,05-03-2026 14:37,4,Snacks & Munchies
+1008,Onion 1kg,85,18,https://example.com/product/1008.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+1009,Cake Slice 250g,255,172,https://example.com/product/1009.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+1010,Orange Juice 1L,351,18,https://example.com/product/1010.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+1011,Cat Litter 250g,150,51,https://example.com/product/1011.jpg,05-03-2026 14:37,12,Pet Care
+1012,Pet Shampoo 500g,255,195,https://example.com/product/1012.jpg,05-03-2026 14:37,12,Pet Care
+1013,Baby Wipes 200g,483,165,https://example.com/product/1013.jpg,05-03-2026 14:37,11,Baby Care
+1014,Potato 500g,409,78,https://example.com/product/1014.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+1015,Milk 1L,423,135,https://example.com/product/1015.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+1016,Poha 200g,268,25,https://example.com/product/1016.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+1017,Salt 500g,428,1,https://example.com/product/1017.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+1018,Chana Dal 1L,231,187,https://example.com/product/1018.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+1019,Baby Shampoo 250g,47,108,https://example.com/product/1019.jpg,05-03-2026 14:37,11,Baby Care
+1020,Moong Dal 1L,592,100,https://example.com/product/1020.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+1021,Cornflakes 250g,287,58,https://example.com/product/1021.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+1022,Green Tea 1L,485,42,https://example.com/product/1022.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+1023,Chocolate Spread 250g,95,141,https://example.com/product/1023.jpg,05-03-2026 14:37,10,Sauces & Spreads
+1024,Mayonnaise 1kg,272,185,https://example.com/product/1024.jpg,05-03-2026 14:37,10,Sauces & Spreads
+1025,Moong Dal 1kg,103,9,https://example.com/product/1025.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+1026,Bhujia 100g,390,170,https://example.com/product/1026.jpg,05-03-2026 14:37,4,Snacks & Munchies
+1027,Energy Drink 200g,205,99,https://example.com/product/1027.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+1028,Brown Bread 1kg,520,164,https://example.com/product/1028.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+1029,Paneer 500g,428,0,https://example.com/product/1029.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+1030,Cat Litter 1L,113,12,https://example.com/product/1030.jpg,05-03-2026 14:37,12,Pet Care
+1031,Tomato 250g,248,173,https://example.com/product/1031.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+1032,Instant Noodles 250g,474,180,https://example.com/product/1032.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+1033,Nachos 200g,163,83,https://example.com/product/1033.jpg,05-03-2026 14:37,4,Snacks & Munchies
+1034,Eggs 250g,73,139,https://example.com/product/1034.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+1035,Moong Dal 200g,216,106,https://example.com/product/1035.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+1036,Garam Masala 500g,199,159,https://example.com/product/1036.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+1037,Cornflakes 100g,252,185,https://example.com/product/1037.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+1038,Salted Peanuts 1kg,124,90,https://example.com/product/1038.jpg,05-03-2026 14:37,4,Snacks & Munchies
+1039,Green Tea 250g,25,23,https://example.com/product/1039.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+1040,Toor Dal 100g,210,172,https://example.com/product/1040.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+1041,Potato Chips 250g,175,4,https://example.com/product/1041.jpg,05-03-2026 14:37,4,Snacks & Munchies
+1042,Curd 1L,105,161,https://example.com/product/1042.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+1043,Milk Drink 200g,573,102,https://example.com/product/1043.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+1044,Turmeric Powder 1kg,63,181,https://example.com/product/1044.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+1045,Upma Mix 1L,149,122,https://example.com/product/1045.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+1046,Paneer 1kg,298,161,https://example.com/product/1046.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+1047,Baby Shampoo 100g,525,41,https://example.com/product/1047.jpg,05-03-2026 14:37,11,Baby Care
+1048,Baby Powder 100g,65,195,https://example.com/product/1048.jpg,05-03-2026 14:37,11,Baby Care
+1049,Nachos 500g,402,24,https://example.com/product/1049.jpg,05-03-2026 14:37,4,Snacks & Munchies
+1050,Toor Dal 100g,458,188,https://example.com/product/1050.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+1051,Curd 200g,478,187,https://example.com/product/1051.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+1052,Lemon Soda 1kg,339,172,https://example.com/product/1052.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+1053,Cooking Oil 250g,371,82,https://example.com/product/1053.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+1054,Cat Food 200g,421,96,https://example.com/product/1054.jpg,05-03-2026 14:37,12,Pet Care
+1055,Apple 200g,344,167,https://example.com/product/1055.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+1056,Pet Shampoo 250g,544,111,https://example.com/product/1056.jpg,05-03-2026 14:37,12,Pet Care
+1057,Instant Noodles 200g,23,96,https://example.com/product/1057.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+1058,Coffee 1kg,525,120,https://example.com/product/1058.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+1059,Bhujia 200g,531,144,https://example.com/product/1059.jpg,05-03-2026 14:37,4,Snacks & Munchies
+1060,Chilli Sauce 250g,358,107,https://example.com/product/1060.jpg,05-03-2026 14:37,10,Sauces & Spreads
+1061,Mango 250g,322,139,https://example.com/product/1061.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+1062,Brown Bread 500g,211,173,https://example.com/product/1062.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+1063,Chilli Sauce 200g,392,168,https://example.com/product/1063.jpg,05-03-2026 14:37,10,Sauces & Spreads
+1064,Dog Food 500g,576,136,https://example.com/product/1064.jpg,05-03-2026 14:37,12,Pet Care
+1065,Butter 1kg,458,2,https://example.com/product/1065.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+1066,Salted Peanuts 1kg,187,134,https://example.com/product/1066.jpg,05-03-2026 14:37,4,Snacks & Munchies
+1067,Baby Soap 250g,275,58,https://example.com/product/1067.jpg,05-03-2026 14:37,11,Baby Care
+1068,Cooking Oil 1kg,483,71,https://example.com/product/1068.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+1069,Mango Juice 500g,294,179,https://example.com/product/1069.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+1070,Baby Lotion 500g,457,107,https://example.com/product/1070.jpg,05-03-2026 14:37,11,Baby Care
+1071,Salt 250g,534,75,https://example.com/product/1071.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+1072,Potato 1L,469,87,https://example.com/product/1072.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+1073,Milk 1L,226,55,https://example.com/product/1073.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+1074,Basmati Rice 1kg,336,172,https://example.com/product/1074.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+1075,Toor Dal 1L,217,83,https://example.com/product/1075.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+1076,Nachos 1kg,95,67,https://example.com/product/1076.jpg,05-03-2026 14:37,4,Snacks & Munchies
+1077,Baby Soap 1L,476,13,https://example.com/product/1077.jpg,05-03-2026 14:37,11,Baby Care
+1078,Poha 100g,451,47,https://example.com/product/1078.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+1079,Turmeric Powder 1kg,181,10,https://example.com/product/1079.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+1080,Chocolate Spread 1kg,65,145,https://example.com/product/1080.jpg,05-03-2026 14:37,10,Sauces & Spreads
+1081,Nachos 200g,91,148,https://example.com/product/1081.jpg,05-03-2026 14:37,4,Snacks & Munchies
+1082,Potato 1kg,433,107,https://example.com/product/1082.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+1083,Dog Biscuits 500g,184,56,https://example.com/product/1083.jpg,05-03-2026 14:37,12,Pet Care
+1084,Orange Juice 1kg,178,179,https://example.com/product/1084.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+1085,Cooking Oil 200g,296,173,https://example.com/product/1085.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+1086,Cat Litter 1L,76,160,https://example.com/product/1086.jpg,05-03-2026 14:37,12,Pet Care
+1087,Mango 200g,489,32,https://example.com/product/1087.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+1088,Peanut Butter 500g,531,125,https://example.com/product/1088.jpg,05-03-2026 14:37,10,Sauces & Spreads
+1089,Cola 200g,435,165,https://example.com/product/1089.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+1090,Baby Powder 250g,364,117,https://example.com/product/1090.jpg,05-03-2026 14:37,11,Baby Care
+1091,Moong Dal 500g,365,32,https://example.com/product/1091.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+1092,Baby Wipes 500g,361,117,https://example.com/product/1092.jpg,05-03-2026 14:37,11,Baby Care
+1093,Nachos 500g,442,144,https://example.com/product/1093.jpg,05-03-2026 14:37,4,Snacks & Munchies
+1094,Red Chilli Powder 1kg,306,183,https://example.com/product/1094.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+1095,Baby Lotion 200g,30,40,https://example.com/product/1095.jpg,05-03-2026 14:37,11,Baby Care
+1096,Baby Shampoo 200g,151,101,https://example.com/product/1096.jpg,05-03-2026 14:37,11,Baby Care
+1097,Apple 1L,271,31,https://example.com/product/1097.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+1098,Tomato Ketchup 100g,108,155,https://example.com/product/1098.jpg,05-03-2026 14:37,10,Sauces & Spreads
+1099,Paneer 250g,365,191,https://example.com/product/1099.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+1100,Chocolate Spread 1L,384,126,https://example.com/product/1100.jpg,05-03-2026 14:37,10,Sauces & Spreads
+1101,Instant Noodles 100g,248,33,https://example.com/product/1101.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+1102,Baby Shampoo 200g,589,173,https://example.com/product/1102.jpg,05-03-2026 14:37,11,Baby Care
+1103,Cake Slice 1L,344,47,https://example.com/product/1103.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+1104,Orange Juice 1L,228,72,https://example.com/product/1104.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+1105,Popcorn 1kg,368,134,https://example.com/product/1105.jpg,05-03-2026 14:37,4,Snacks & Munchies
+1106,Baby Soap 200g,203,68,https://example.com/product/1106.jpg,05-03-2026 14:37,11,Baby Care
+1107,Baby Shampoo 1L,470,100,https://example.com/product/1107.jpg,05-03-2026 14:37,11,Baby Care
+1108,Black Tea 250g,284,59,https://example.com/product/1108.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+1109,Bhujia 100g,448,138,https://example.com/product/1109.jpg,05-03-2026 14:37,4,Snacks & Munchies
+1110,Baby Lotion 1L,565,97,https://example.com/product/1110.jpg,05-03-2026 14:37,11,Baby Care
+1111,Cat Litter 1kg,100,88,https://example.com/product/1111.jpg,05-03-2026 14:37,12,Pet Care
+1112,Onion 200g,184,172,https://example.com/product/1112.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+1113,Cold Coffee 200g,37,132,https://example.com/product/1113.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+1114,Onion 500g,485,154,https://example.com/product/1114.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+1115,Cake Slice 250g,125,157,https://example.com/product/1115.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+1116,Cooking Oil 100g,127,127,https://example.com/product/1116.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+1117,Curd 250g,483,155,https://example.com/product/1117.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+1118,Cooking Oil 100g,308,81,https://example.com/product/1118.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+1119,Garam Masala 200g,317,107,https://example.com/product/1119.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+1120,Baby Lotion 500g,209,83,https://example.com/product/1120.jpg,05-03-2026 14:37,11,Baby Care
+1121,Moong Dal 250g,323,199,https://example.com/product/1121.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+1122,Baby Shampoo 1L,470,74,https://example.com/product/1122.jpg,05-03-2026 14:37,11,Baby Care
+1123,Popcorn 500g,574,76,https://example.com/product/1123.jpg,05-03-2026 14:37,4,Snacks & Munchies
+1124,Dog Food 1L,147,96,https://example.com/product/1124.jpg,05-03-2026 14:37,12,Pet Care
+1125,Red Chilli Powder 1kg,65,177,https://example.com/product/1125.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+1126,Onion 200g,384,159,https://example.com/product/1126.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+1127,Apple 250g,501,168,https://example.com/product/1127.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+1128,Cupcake 250g,87,189,https://example.com/product/1128.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+1129,Toor Dal 100g,458,10,https://example.com/product/1129.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+1130,Energy Drink 250g,228,110,https://example.com/product/1130.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+1131,Mayonnaise 500g,94,140,https://example.com/product/1131.jpg,05-03-2026 14:37,10,Sauces & Spreads
+1132,Baby Powder 100g,563,72,https://example.com/product/1132.jpg,05-03-2026 14:37,11,Baby Care
+1133,Baby Shampoo 1kg,259,1,https://example.com/product/1133.jpg,05-03-2026 14:37,11,Baby Care
+1134,Cola 200g,248,178,https://example.com/product/1134.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+1135,Turmeric Powder 1L,124,100,https://example.com/product/1135.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+1136,Upma Mix 250g,573,175,https://example.com/product/1136.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+1137,Peanut Butter 500g,474,86,https://example.com/product/1137.jpg,05-03-2026 14:37,10,Sauces & Spreads
+1138,Green Tea 250g,395,46,https://example.com/product/1138.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+1139,Toor Dal 200g,148,185,https://example.com/product/1139.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+1140,Potato Chips 250g,314,67,https://example.com/product/1140.jpg,05-03-2026 14:37,4,Snacks & Munchies
+1141,Milk Drink 100g,236,108,https://example.com/product/1141.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+1142,Cooking Oil 1L,126,183,https://example.com/product/1142.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+1143,Paneer 1kg,487,90,https://example.com/product/1143.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+1144,Orange Juice 250g,433,2,https://example.com/product/1144.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+1145,Cake Slice 1L,66,66,https://example.com/product/1145.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+1146,Chocolate Spread 200g,313,174,https://example.com/product/1146.jpg,05-03-2026 14:37,10,Sauces & Spreads
+1147,Banana 500g,302,180,https://example.com/product/1147.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+1148,Eggs 500g,504,12,https://example.com/product/1148.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+1149,Baby Soap 250g,515,84,https://example.com/product/1149.jpg,05-03-2026 14:37,11,Baby Care
+1150,Cat Food 500g,157,98,https://example.com/product/1150.jpg,05-03-2026 14:37,12,Pet Care
+1151,Orange Juice 500g,460,198,https://example.com/product/1151.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+1152,Instant Noodles 250g,499,110,https://example.com/product/1152.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+1153,Cat Litter 100g,568,84,https://example.com/product/1153.jpg,05-03-2026 14:37,12,Pet Care
+1154,Cold Coffee 100g,399,169,https://example.com/product/1154.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+1155,Lemon Soda 100g,551,23,https://example.com/product/1155.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+1156,Energy Drink 200g,172,146,https://example.com/product/1156.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+1157,Brown Bread 100g,75,126,https://example.com/product/1157.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+1158,Mango 250g,421,109,https://example.com/product/1158.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+1159,Milk Drink 250g,600,163,https://example.com/product/1159.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+1160,Carrot 250g,196,46,https://example.com/product/1160.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+1161,Onion 500g,213,51,https://example.com/product/1161.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+1162,Cupcake 500g,380,110,https://example.com/product/1162.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+1163,Chana Dal 100g,204,41,https://example.com/product/1163.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+1164,Wheat Flour 250g,593,52,https://example.com/product/1164.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+1165,Baby Wipes 200g,291,142,https://example.com/product/1165.jpg,05-03-2026 14:37,11,Baby Care
+1166,Green Tea 100g,546,83,https://example.com/product/1166.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+1167,Mango 500g,414,104,https://example.com/product/1167.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+1168,Cornflakes 1kg,526,43,https://example.com/product/1168.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+1169,Salted Peanuts 250g,297,31,https://example.com/product/1169.jpg,05-03-2026 14:37,4,Snacks & Munchies
+1170,Onion 250g,454,76,https://example.com/product/1170.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+1171,Onion 250g,321,181,https://example.com/product/1171.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+1172,Red Chilli Powder 100g,33,186,https://example.com/product/1172.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+1173,Energy Drink 100g,182,139,https://example.com/product/1173.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+1174,Instant Noodles 1kg,436,168,https://example.com/product/1174.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+1175,Muffin 100g,327,69,https://example.com/product/1175.jpg,05-03-2026 14:37,6,Bakery & Biscuits
+1176,Baby Powder 200g,422,30,https://example.com/product/1176.jpg,05-03-2026 14:37,11,Baby Care
+1177,Chilli Sauce 500g,573,181,https://example.com/product/1177.jpg,05-03-2026 14:37,10,Sauces & Spreads
+1178,Butter 250g,222,31,https://example.com/product/1178.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+1179,Potato Chips 200g,45,138,https://example.com/product/1179.jpg,05-03-2026 14:37,4,Snacks & Munchies
+1180,Moong Dal 200g,522,11,https://example.com/product/1180.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+1181,Baby Shampoo 1kg,407,96,https://example.com/product/1181.jpg,05-03-2026 14:37,11,Baby Care
+1182,Potato 200g,318,97,https://example.com/product/1182.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+1183,Coffee 200g,306,5,https://example.com/product/1183.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+1184,Pet Shampoo 500g,468,141,https://example.com/product/1184.jpg,05-03-2026 14:37,12,Pet Care
+1185,Cornflakes 200g,476,195,https://example.com/product/1185.jpg,05-03-2026 14:37,5,Breakfast & Instant Food
+1186,Mayonnaise 100g,340,80,https://example.com/product/1186.jpg,05-03-2026 14:37,10,Sauces & Spreads
+1187,Butter 100g,236,12,https://example.com/product/1187.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+1188,Apple 1kg,313,83,https://example.com/product/1188.jpg,05-03-2026 14:37,2,Fruits & Vegetables
+1189,Lemon Soda 200g,359,94,https://example.com/product/1189.jpg,05-03-2026 14:37,3,Cold Drinks & Juices
+1190,Moong Dal 1kg,546,7,https://example.com/product/1190.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+1191,Black Tea 200g,83,149,https://example.com/product/1191.jpg,05-03-2026 14:37,7,"Tea, Coffee & Milk Drinks"
+1192,Basmati Rice 500g,328,85,https://example.com/product/1192.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+1193,Turmeric Powder 100g,25,26,https://example.com/product/1193.jpg,05-03-2026 14:37,9,"Masala, Oil & More"
+1194,Chocolate Spread 1L,371,77,https://example.com/product/1194.jpg,05-03-2026 14:37,10,Sauces & Spreads
+1195,Cat Food 200g,329,27,https://example.com/product/1195.jpg,05-03-2026 14:37,12,Pet Care
+1196,Pet Shampoo 500g,381,9,https://example.com/product/1196.jpg,05-03-2026 14:37,12,Pet Care
+1197,Wheat Flour 1L,556,129,https://example.com/product/1197.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
+1198,Paneer 200g,529,179,https://example.com/product/1198.jpg,05-03-2026 14:37,1,"Dairy, Bread & Eggs"
+1199,Baby Powder 250g,489,86,https://example.com/product/1199.jpg,05-03-2026 14:37,11,Baby Care
+1200,Chana Dal 100g,214,157,https://example.com/product/1200.jpg,05-03-2026 14:37,8,"Atta, Rice & Dal"
